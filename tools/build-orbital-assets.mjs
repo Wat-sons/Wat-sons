@@ -484,13 +484,23 @@ function flightlyArt(p) {
     })
     .join("\n");
 
+  // Label offsets were chosen against sampled route curves and node rims so
+  // no airport name sits on top of a line. See docs/design-review.md.
+  const labelLayout = {
+    TYN: { dx: 12, dy: 8, anchor: "start" },
+    SJW: { dx: 12, dy: -10, anchor: "start" },
+    WUH: { dx: 12, dy: 20, anchor: "end" },
+    FOC: { dx: 12, dy: 8, anchor: "start" },
+    XMN: { dx: 12, dy: 8, anchor: "start" },
+  };
   const nodeMarkup = Object.entries(nodes)
     .map(([name, [x, y]]) => {
       const primary = name === "TYN" || name === "FOC";
+      const { dx, dy, anchor } = labelLayout[name];
       return `<g>
         <circle cx="${x}" cy="${y}" r="${primary ? 8 : 6.5}" fill="${p.bg}" stroke="${primary ? p.accent : p.accent2}" stroke-width="2.4"/>
         <circle cx="${x}" cy="${y}" r="2.4" fill="${primary ? p.accent : p.accent2}"/>
-        <text x="${x + (name === "FOC" || name === "XMN" ? 13 : 12)}" y="${y + (name === "SJW" || name === "TYN" ? -12 : 5)}" font-family="${MONO}" font-size="12.5" font-weight="700" letter-spacing="1" fill="${p.ink}">${name}</text>
+        <text x="${x + dx}" y="${y + dy}" text-anchor="${anchor}" font-family="${MONO}" font-size="12.5" font-weight="700" letter-spacing="1" fill="${p.ink}">${name}</text>
       </g>`;
     })
     .join("\n");
@@ -540,9 +550,9 @@ function radarArt(p) {
       <circle cx="925" cy="106" r="11" fill="none" stroke="${p.accent}" stroke-width="1.5" opacity=".75"/>
       <rect x="921" y="102" width="8" height="8" fill="${p.accent}"/>
     </g>
-${text({ x: cx + 46, y: cy - 5, value: "¥42", size: 12, fill: p.accent, family: MONO, weight: 700 })}
-${text({ x: cx + 82, y: cy - 5, value: "¥35", size: 12, fill: p.accent, family: MONO, weight: 700 })}
-${text({ x: cx + 118, y: cy - 5, value: "¥30", size: 12, fill: p.accent, family: MONO, weight: 700 })}
+${text({ x: cx + 46, y: cy + 16, value: "¥42", size: 12, fill: p.accent, family: MONO, weight: 700 })}
+${text({ x: cx + 82, y: cy + 16, value: "¥35", size: 12, fill: p.accent, family: MONO, weight: 700 })}
+${text({ x: cx + 118, y: cy + 16, value: "¥30", size: 12, fill: p.accent, family: MONO, weight: 700 })}
 ${text({ x: 652, y: 305, value: "THRESHOLD / LIVE SCAN", size: 10.5, fill: p.muted, family: MONO, weight: 600, spacing: 1.45 })}
 ${text({ x: 1072, y: 305, value: "PRICE SIGNAL / 03", size: 10.5, fill: p.muted, family: MONO, weight: 600, spacing: 1.45, anchor: "end" })}`;
 }
@@ -569,7 +579,7 @@ function labArt(p) {
       </g>`;
       }
       return `<g>
-        <rect x="${x}" y="${y}" width="${size}" height="${size}" fill="${p.bg}" fill-opacity=".72" stroke="${p.accent2}" stroke-width="1.8"/>
+        <rect x="${x}" y="${y}" width="${size}" height="${size}" fill="${p.bg}" stroke="${p.accent2}" stroke-width="1.8"/>
         <text x="${cx}" y="${cy + 5}" text-anchor="middle" font-family="${MONO}" font-size="16" font-weight="700" letter-spacing="1" fill="${p.accent2}">${label}</text>
       </g>`;
     })
@@ -584,8 +594,7 @@ ${tileMarkup}
     <rect x="645" y="286" width="6" height="6" fill="${p.accent}"/>
 ${text({ x: 659, y: 292, value: "02 PROJECTS / SHIPPED", size: 10.5, fill: p.accent, family: MONO, weight: 700, spacing: 1.25 })}
 ${text({ x: 1072, y: 292, value: "03 EXPERIMENTS / IN-PAGE", size: 10.5, fill: p.accent2, family: MONO, weight: 700, spacing: 1.25, anchor: "end" })}
-    <!-- annotation lines kept outside the title column -->
-    <path d="M 897 55 H 943 M 897 55 V 77" fill="none" stroke="${p.muted}" stroke-width="1.2" opacity=".72"/>`;
+    <!-- the launch trail intentionally runs beneath the opaque tiles -->`;
 }
 
 function buildCovers() {

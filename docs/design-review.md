@@ -32,6 +32,7 @@ The concept survives the review: **ORBITAL Q** is a recognisable symbol rather t
 4. **Every project cover repeated a signature at the bottom right.** `QUCHEN / 2026` became visual filler by the fourth cover. It was removed from all four; the archive index, project art labels and actual project heading carry enough identity.
 5. **Some README copy explained the design instead of expressing it.** "No badge wall — just the working set" was cut. The blank "carried through as one continuous practice" phrase was shortened to "carried through end to end".
 6. **The activity alt text hard-coded numbers that the workflow can change.** It now describes the metrics generically; the generated SVG itself retains the current figures and generation date.
+7. **Art strokes crossed small text on two covers.** A path-sampling audit found three Flightly route curves passing through airport-name bounds and the radar sweep passing through `¥42`; the lab cover's top-right annotation mark also touched the `ORBITAL Q / ARCHIVE` meta line, and its dashed trail showed through the outlined tile behind `05`. Airport labels were moved to collision-free offsets, the threshold labels moved below the sweep, the stray annotation mark was removed and the outlined tiles were made opaque. Re-running the stroke/text sample now reports no collisions on Flightly or Deal Radar.
 
 ### Considered and refused
 

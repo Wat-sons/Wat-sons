@@ -34,27 +34,27 @@
 <g>
         <circle cx="690" cy="150" r="8" fill="#E9F1ED" stroke="#A94C3B" stroke-width="2.4"/>
         <circle cx="690" cy="150" r="2.4" fill="#A94C3B"/>
-        <text x="702" y="138" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" letter-spacing="1" fill="#142F38">TYN</text>
+        <text x="702" y="158" text-anchor="start" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" letter-spacing="1" fill="#142F38">TYN</text>
       </g>
 <g>
         <circle cx="730" cy="122" r="6.5" fill="#E9F1ED" stroke="#286F6A" stroke-width="2.4"/>
         <circle cx="730" cy="122" r="2.4" fill="#286F6A"/>
-        <text x="742" y="110" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" letter-spacing="1" fill="#142F38">SJW</text>
+        <text x="742" y="112" text-anchor="start" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" letter-spacing="1" fill="#142F38">SJW</text>
       </g>
 <g>
         <circle cx="830" cy="193" r="6.5" fill="#E9F1ED" stroke="#286F6A" stroke-width="2.4"/>
         <circle cx="830" cy="193" r="2.4" fill="#286F6A"/>
-        <text x="842" y="198" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" letter-spacing="1" fill="#142F38">WUH</text>
+        <text x="842" y="213" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" letter-spacing="1" fill="#142F38">WUH</text>
       </g>
 <g>
         <circle cx="984" cy="221" r="8" fill="#E9F1ED" stroke="#A94C3B" stroke-width="2.4"/>
         <circle cx="984" cy="221" r="2.4" fill="#A94C3B"/>
-        <text x="997" y="226" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" letter-spacing="1" fill="#142F38">FOC</text>
+        <text x="996" y="229" text-anchor="start" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" letter-spacing="1" fill="#142F38">FOC</text>
       </g>
 <g>
         <circle cx="955" cy="263" r="6.5" fill="#E9F1ED" stroke="#286F6A" stroke-width="2.4"/>
         <circle cx="955" cy="263" r="2.4" fill="#286F6A"/>
-        <text x="968" y="268" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" letter-spacing="1" fill="#142F38">XMN</text>
+        <text x="967" y="271" text-anchor="start" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" letter-spacing="1" fill="#142F38">XMN</text>
       </g>
     <!-- one fare point catches the light -->
     <rect x="924" y="156" width="8" height="8" transform="rotate(45 928 160)" fill="#A94C3B"/>

@@ -38,9 +38,9 @@
       <circle cx="925" cy="106" r="11" fill="none" stroke="#D1AD65" stroke-width="1.5" opacity=".75"/>
       <rect x="921" y="102" width="8" height="8" fill="#D1AD65"/>
     </g>
-<text x="896" y="171" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="0" fill="#D1AD65" text-anchor="start" opacity="1">¥42</text>
-<text x="932" y="171" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="0" fill="#D1AD65" text-anchor="start" opacity="1">¥35</text>
-<text x="968" y="171" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="0" fill="#D1AD65" text-anchor="start" opacity="1">¥30</text>
+<text x="896" y="192" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="0" fill="#D1AD65" text-anchor="start" opacity="1">¥42</text>
+<text x="932" y="192" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="0" fill="#D1AD65" text-anchor="start" opacity="1">¥35</text>
+<text x="968" y="192" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="0" fill="#D1AD65" text-anchor="start" opacity="1">¥30</text>
 <text x="652" y="305" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" letter-spacing="1.45" fill="#8C9B8D" text-anchor="start" opacity="1">THRESHOLD / LIVE SCAN</text>
 <text x="1072" y="305" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" letter-spacing="1.45" fill="#8C9B8D" text-anchor="end" opacity="1">PRICE SIGNAL / 03</text>
   </g>

@@ -3,9 +3,9 @@ PASS  assets/orbital-q.svg exists and is a lean SVG (6944 bytes)
 PASS  assets/activity.svg exists and is a lean SVG (6343 bytes)
 PASS  assets/end-of-transmission.svg exists and is a lean SVG (6737 bytes)
 PASS  assets/projects/xcpc-vp-tracker.svg exists and is a lean SVG (11473 bytes)
-PASS  assets/projects/flightly.svg exists and is a lean SVG (6911 bytes)
+PASS  assets/projects/flightly.svg exists and is a lean SVG (7009 bytes)
 PASS  assets/projects/deal-radar.svg exists and is a lean SVG (7892 bytes)
-PASS  assets/projects/quchen-lab.svg exists and is a lean SVG (6198 bytes)
+PASS  assets/projects/quchen-lab.svg exists and is a lean SVG (6048 bytes)
 PASS  8 SVG files have matching viewBox/dimensions, title/description and no external payloads
 PASS  README contains heading: ## 01 — ABOUT ME
 PASS  README contains heading: ## 02 — TECH STACK
