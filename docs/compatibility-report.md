@@ -2,7 +2,7 @@
 
 Checked: 2026-12-20 (Asia/Shanghai)<br>
 Live page: <https://github.com/Wat-sons><br>
-Baseline: `becbf80` · design commit: `38a531c` · current main after activity refresh: see `git log -1`
+Baseline: `becbf80` · visual redesign: `38a531c` · activity refresh: `f54c1a9` · cover polish: `c5b8a54`
 
 ## Result
 
@@ -16,6 +16,7 @@ Baseline: `becbf80` · design commit: `38a531c` · current main after activity r
 | XML parse of eight SVG files | Pass | Python `ElementTree.parse` accepted all 8 |
 | SVG contract | Pass | matching `viewBox`/width/height, title + desc, no script, style, foreignObject, remote href or embedded raster payload |
 | SVG text containment in Chrome | Pass | `tools/render-check.mjs`: 8/8 assets, 0 text/element bounds outside their canvas; total 66 text nodes |
+| Cover stroke/text sampling | Pass after polish | Flightly route labels repositioned; Deal Radar threshold labels moved below the sweep; lab annotation mark removed. No route or ring stroke now crosses Flightly or Deal Radar text. |
 | Static README checks | Pass | `docs/evidence/static-check.txt`: 9 relative references resolve, 4 project entries, 1 details block, 8 meaningful image alts, 24 contrast pairs |
 | Minimum text contrast in the design system | Pass | 4.73:1 — Lab accent `#B43D1E` on paper `#ECE8DC`; all measured pairs exceed 4.5:1 |
 | Whitespace / patch hygiene | Pass | `git diff --check` exit 0 on the delivered commit |
@@ -79,7 +80,7 @@ The rendered README's images are rewritten by GitHub to repository-relative serv
 - The run generated an update and committed it as `f54c1a9` (`chore(activity): refresh ORBITAL Q signal`), changing the canonical `assets/activity.svg` from 316 to 318 public contributions.
 - The workflow uses the repository `GITHUB_TOKEN`, writes only to `main`, and only commits when the generated SVG changes.
 
-One delivery-time CDN observation: immediately after the bot commit, `/raw/main/assets/activity.svg` and `raw.githubusercontent.com/.../main/...` briefly continued to serve the previous 316-contribution bytes, while `/raw/refs/heads/main/assets/activity.svg` and the Git object at `f54c1a9` already contained 318. This is GitHub edge-cache lag on the same stable relative URL, not a missing asset or a layout failure; the layout is identical and future refreshes overwrite the same path.
+One delivery-time CDN observation: immediately after the bot commit, `/raw/main/assets/activity.svg` and `raw.githubusercontent.com/.../main/...` briefly continued to serve the previous 316-contribution bytes, while `/raw/refs/heads/main/assets/activity.svg` and the Git object at `f54c1a9` already contained 318. A later recheck returned 318 from `/raw/main` too. This was normal edge-cache lag on the same stable relative URL, not a missing asset or a layout failure.
 
 ## Requirements trace
 
