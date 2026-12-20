@@ -1,6 +1,6 @@
 PASS  assets/banner.svg exists and is a lean SVG (8048 bytes)
 PASS  assets/orbital-q.svg exists and is a lean SVG (6944 bytes)
-PASS  assets/activity.svg exists and is a lean SVG (6294 bytes)
+PASS  assets/activity.svg exists and is a lean SVG (6343 bytes)
 PASS  assets/end-of-transmission.svg exists and is a lean SVG (6737 bytes)
 PASS  assets/projects/xcpc-vp-tracker.svg exists and is a lean SVG (11473 bytes)
 PASS  assets/projects/flightly.svg exists and is a lean SVG (6911 bytes)

@@ -1,0 +1,325 @@
+{
+  "url": "https://github.com/Wat-sons",
+  "checkedAt": "2026-12-20T10:08:20.065Z",
+  "reports": [
+    {
+      "scheme": "dark",
+      "status": 200,
+      "badResourceRequests": [],
+      "metrics": {
+        "headingCount": 6,
+        "h2": [
+          "01 — ABOUT ME",
+          "02 — TECH STACK",
+          "03 — SELECTED PROJECTS",
+          "04 — COMPETITIVE PROGRAMMING",
+          "05 — GITHUB ACTIVITY",
+          "06 — CONNECT"
+        ],
+        "h3": [
+          "01 · XCPC-VP-Tracker",
+          "02 · Flightly",
+          "03 · Deal Radar",
+          "04 · WAT—SONS / LAB"
+        ],
+        "imageCount": 8,
+        "allImagesLoaded": true,
+        "images": [
+          {
+            "src": "/Wat-sons/Wat-sons/raw/main/assets/banner.svg",
+            "complete": true,
+            "natural": [
+              1280,
+              400
+            ],
+            "rendered": [
+              846,
+              264
+            ],
+            "float": "none"
+          },
+          {
+            "src": "/Wat-sons/Wat-sons/raw/main/assets/orbital-q.svg",
+            "complete": true,
+            "natural": [
+              640,
+              640
+            ],
+            "rendered": [
+              152,
+              132
+            ],
+            "float": "right"
+          },
+          {
+            "src": "/Wat-sons/Wat-sons/raw/main/assets/projects/xcpc-vp-tracker.svg",
+            "complete": true,
+            "natural": [
+              1120,
+              350
+            ],
+            "rendered": [
+              846,
+              264
+            ],
+            "float": "none"
+          },
+          {
+            "src": "/Wat-sons/Wat-sons/raw/main/assets/projects/flightly.svg",
+            "complete": true,
+            "natural": [
+              1120,
+              350
+            ],
+            "rendered": [
+              846,
+              264
+            ],
+            "float": "none"
+          },
+          {
+            "src": "/Wat-sons/Wat-sons/raw/main/assets/projects/deal-radar.svg",
+            "complete": true,
+            "natural": [
+              1120,
+              350
+            ],
+            "rendered": [
+              846,
+              264
+            ],
+            "float": "none"
+          },
+          {
+            "src": "/Wat-sons/Wat-sons/raw/main/assets/projects/quchen-lab.svg",
+            "complete": true,
+            "natural": [
+              1120,
+              350
+            ],
+            "rendered": [
+              846,
+              264
+            ],
+            "float": "none"
+          },
+          {
+            "src": "/Wat-sons/Wat-sons/raw/main/assets/activity.svg",
+            "complete": true,
+            "natural": [
+              1120,
+              210
+            ],
+            "rendered": [
+              846,
+              159
+            ],
+            "float": "none"
+          },
+          {
+            "src": "/Wat-sons/Wat-sons/raw/main/assets/end-of-transmission.svg",
+            "complete": true,
+            "natural": [
+              1120,
+              150
+            ],
+            "rendered": [
+              846,
+              113
+            ],
+            "float": "none"
+          }
+        ],
+        "detailsCount": 1,
+        "detailsDefaultOpen": false,
+        "tableRows": 23,
+        "externalArticleLinks": 34,
+        "mailto": "mailto:2673052046@qq.com",
+        "workflowHref": "https://github.com/Wat-sons/Wat-sons/blob/main/.github/workflows/activity.yml",
+        "articleWidth": 846,
+        "articleScrollWidth": 846,
+        "articleClientWidth": 846,
+        "bodyScrollWidth": 1440,
+        "viewportWidth": 1440,
+        "bodyBackground": "rgb(13, 17, 23)",
+        "textColor": "rgb(240, 246, 252)",
+        "themeMode": "auto",
+        "themeScheme": "dark",
+        "title": "Wat-sons (quchen) · GitHub"
+      }
+    },
+    {
+      "scheme": "light",
+      "status": 200,
+      "badResourceRequests": [],
+      "metrics": {
+        "headingCount": 6,
+        "h2": [
+          "01 — ABOUT ME",
+          "02 — TECH STACK",
+          "03 — SELECTED PROJECTS",
+          "04 — COMPETITIVE PROGRAMMING",
+          "05 — GITHUB ACTIVITY",
+          "06 — CONNECT"
+        ],
+        "h3": [
+          "01 · XCPC-VP-Tracker",
+          "02 · Flightly",
+          "03 · Deal Radar",
+          "04 · WAT—SONS / LAB"
+        ],
+        "imageCount": 8,
+        "allImagesLoaded": true,
+        "images": [
+          {
+            "src": "/Wat-sons/Wat-sons/raw/main/assets/banner.svg",
+            "complete": true,
+            "natural": [
+              1280,
+              400
+            ],
+            "rendered": [
+              846,
+              264
+            ],
+            "float": "none"
+          },
+          {
+            "src": "/Wat-sons/Wat-sons/raw/main/assets/orbital-q.svg",
+            "complete": true,
+            "natural": [
+              640,
+              640
+            ],
+            "rendered": [
+              152,
+              132
+            ],
+            "float": "right"
+          },
+          {
+            "src": "/Wat-sons/Wat-sons/raw/main/assets/projects/xcpc-vp-tracker.svg",
+            "complete": true,
+            "natural": [
+              1120,
+              350
+            ],
+            "rendered": [
+              846,
+              264
+            ],
+            "float": "none"
+          },
+          {
+            "src": "/Wat-sons/Wat-sons/raw/main/assets/projects/flightly.svg",
+            "complete": true,
+            "natural": [
+              1120,
+              350
+            ],
+            "rendered": [
+              846,
+              264
+            ],
+            "float": "none"
+          },
+          {
+            "src": "/Wat-sons/Wat-sons/raw/main/assets/projects/deal-radar.svg",
+            "complete": true,
+            "natural": [
+              1120,
+              350
+            ],
+            "rendered": [
+              846,
+              264
+            ],
+            "float": "none"
+          },
+          {
+            "src": "/Wat-sons/Wat-sons/raw/main/assets/projects/quchen-lab.svg",
+            "complete": true,
+            "natural": [
+              1120,
+              350
+            ],
+            "rendered": [
+              846,
+              264
+            ],
+            "float": "none"
+          },
+          {
+            "src": "/Wat-sons/Wat-sons/raw/main/assets/activity.svg",
+            "complete": true,
+            "natural": [
+              1120,
+              210
+            ],
+            "rendered": [
+              846,
+              159
+            ],
+            "float": "none"
+          },
+          {
+            "src": "/Wat-sons/Wat-sons/raw/main/assets/end-of-transmission.svg",
+            "complete": true,
+            "natural": [
+              1120,
+              150
+            ],
+            "rendered": [
+              846,
+              113
+            ],
+            "float": "none"
+          }
+        ],
+        "detailsCount": 1,
+        "detailsDefaultOpen": false,
+        "tableRows": 23,
+        "externalArticleLinks": 34,
+        "mailto": "mailto:2673052046@qq.com",
+        "workflowHref": "https://github.com/Wat-sons/Wat-sons/blob/main/.github/workflows/activity.yml",
+        "articleWidth": 846,
+        "articleScrollWidth": 846,
+        "articleClientWidth": 846,
+        "bodyScrollWidth": 1440,
+        "viewportWidth": 1440,
+        "bodyBackground": "rgb(255, 255, 255)",
+        "textColor": "rgb(31, 35, 40)",
+        "themeMode": "auto",
+        "themeScheme": "dark",
+        "title": "Wat-sons (quchen) · GitHub",
+        "detailsAfterClick": true,
+        "tableRowsWhenOpen": 23,
+        "articleScrollWidthWithOpenDetails": 846
+      }
+    },
+    {
+      "scheme": "light-mobile",
+      "metrics": {
+        "viewportWidth": 390,
+        "articleWidth": 308,
+        "articleScrollWidth": 308,
+        "bodyScrollWidth": 390,
+        "allImagesLoaded": true,
+        "imageWidths": [
+          308,
+          152,
+          308,
+          308,
+          308,
+          308,
+          308,
+          308
+        ],
+        "subRect": {
+          "w": 300,
+          "h": 35
+        }
+      }
+    }
+  ]
+}
