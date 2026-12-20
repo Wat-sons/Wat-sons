@@ -1,0 +1,249 @@
+{
+  "checkedAt": "2026-12-20",
+  "method": "curl -L with system Chrome UA through configured local proxy",
+  "summary": {
+    "total": 34,
+    "ok": 33,
+    "blocked": 1
+  },
+  "results": [
+    {
+      "url": "https://ac.nowcoder.com/acm/contest/profile/951251697",
+      "status": 200,
+      "final": "https://ac.nowcoder.com/acm/contest/profile/951251697",
+      "error": "",
+      "ok": true
+    },
+    {
+      "url": "https://code.visualstudio.com/",
+      "status": 200,
+      "final": "https://code.visualstudio.com/",
+      "error": "",
+      "ok": true
+    },
+    {
+      "url": "https://codeforces.com/profile/quchen666",
+      "status": 403,
+      "final": "https://codeforces.com/profile/quchen666",
+      "error": "",
+      "ok": false
+    },
+    {
+      "url": "https://developer.mozilla.org/docs/Web",
+      "status": 200,
+      "final": "https://developer.mozilla.org/en-US/docs/Web",
+      "error": "",
+      "ok": true
+    },
+    {
+      "url": "https://developer.mozilla.org/docs/Web/JavaScript",
+      "status": 200,
+      "final": "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+      "error": "",
+      "ok": true
+    },
+    {
+      "url": "https://docs.github.com/actions",
+      "status": 200,
+      "final": "https://docs.github.com/en/actions",
+      "error": "",
+      "ok": true
+    },
+    {
+      "url": "https://git-scm.com/",
+      "status": 200,
+      "final": "https://git-scm.com/",
+      "error": "",
+      "ok": true
+    },
+    {
+      "url": "https://github.com/Wat-sons",
+      "status": 200,
+      "final": "https://github.com/Wat-sons",
+      "error": "",
+      "ok": true
+    },
+    {
+      "url": "https://github.com/Wat-sons/XCPC-Solutions",
+      "status": 200,
+      "final": "https://github.com/Wat-sons/XCPC-Solutions",
+      "error": "",
+      "ok": true
+    },
+    {
+      "url": "https://github.com/Wat-sons/XCPC-VP-Tracker",
+      "status": 200,
+      "final": "https://github.com/Wat-sons/XCPC-VP-Tracker",
+      "error": "",
+      "ok": true
+    },
+    {
+      "url": "https://github.com/Wat-sons/deal-radar",
+      "status": 200,
+      "final": "https://github.com/Wat-sons/deal-radar",
+      "error": "",
+      "ok": true
+    },
+    {
+      "url": "https://github.com/Wat-sons/flightly",
+      "status": 200,
+      "final": "https://github.com/Wat-sons/flightly",
+      "error": "",
+      "ok": true
+    },
+    {
+      "url": "https://github.com/Wat-sons/wat-sons-lab",
+      "status": 200,
+      "final": "https://github.com/Wat-sons/wat-sons-lab",
+      "error": "",
+      "ok": true
+    },
+    {
+      "url": "https://github.com/Wat-sons?tab=repositories",
+      "status": 200,
+      "final": "https://github.com/Wat-sons?tab=repositories",
+      "error": "",
+      "ok": true
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/cpp/",
+      "status": 200,
+      "final": "https://learn.microsoft.com/en-us/cpp/?view=msvc-180",
+      "error": "",
+      "ok": true
+    },
+    {
+      "url": "https://matplotlib.org/",
+      "status": 200,
+      "final": "https://matplotlib.org/",
+      "error": "",
+      "ok": true
+    },
+    {
+      "url": "https://numpy.org/",
+      "status": 200,
+      "final": "https://numpy.org/",
+      "error": "",
+      "ok": true
+    },
+    {
+      "url": "https://pandas.pydata.org/",
+      "status": 200,
+      "final": "https://pandas.pydata.org/",
+      "error": "",
+      "ok": true
+    },
+    {
+      "url": "https://pytorch.org/",
+      "status": 200,
+      "final": "https://pytorch.org/",
+      "error": "",
+      "ok": true
+    },
+    {
+      "url": "https://react.dev/",
+      "status": 200,
+      "final": "https://react.dev/",
+      "error": "",
+      "ok": true
+    },
+    {
+      "url": "https://tailwindcss.com/",
+      "status": 200,
+      "final": "https://tailwindcss.com/",
+      "error": "",
+      "ok": true
+    },
+    {
+      "url": "https://vite.dev/",
+      "status": 200,
+      "final": "https://vite.dev/",
+      "error": "",
+      "ok": true
+    },
+    {
+      "url": "https://wat-sons.github.io/",
+      "status": 200,
+      "final": "https://wat-sons.github.io/",
+      "error": "",
+      "ok": true
+    },
+    {
+      "url": "https://wat-sons.github.io/#competition",
+      "status": 200,
+      "final": "https://wat-sons.github.io/#competition",
+      "error": "",
+      "ok": true
+    },
+    {
+      "url": "https://wat-sons.github.io/XCPC-VP-Tracker/",
+      "status": 200,
+      "final": "https://wat-sons.github.io/XCPC-VP-Tracker/",
+      "error": "",
+      "ok": true
+    },
+    {
+      "url": "https://wat-sons.github.io/deal-radar/",
+      "status": 200,
+      "final": "https://wat-sons.github.io/deal-radar/",
+      "error": "",
+      "ok": true
+    },
+    {
+      "url": "https://wat-sons.github.io/flightly/",
+      "status": 200,
+      "final": "https://wat-sons.github.io/flightly/",
+      "error": "",
+      "ok": true
+    },
+    {
+      "url": "https://wat-sons.github.io/wat-sons-lab/",
+      "status": 200,
+      "final": "https://wat-sons.github.io/wat-sons-lab/",
+      "error": "",
+      "ok": true
+    },
+    {
+      "url": "https://www.cnblogs.com/quchen-blog",
+      "status": 200,
+      "final": "https://www.cnblogs.com/quchen-blog",
+      "error": "",
+      "ok": true
+    },
+    {
+      "url": "https://www.gnu.org/software/bash/",
+      "status": 200,
+      "final": "https://www.gnu.org/software/bash/",
+      "error": "",
+      "ok": true
+    },
+    {
+      "url": "https://www.jetbrains.com/pycharm/",
+      "status": 200,
+      "final": "https://www.jetbrains.com/pycharm/",
+      "error": "",
+      "ok": true
+    },
+    {
+      "url": "https://www.kernel.org/",
+      "status": 200,
+      "final": "https://www.kernel.org/",
+      "error": "",
+      "ok": true
+    },
+    {
+      "url": "https://www.python.org/",
+      "status": 200,
+      "final": "https://www.python.org/",
+      "error": "",
+      "ok": true
+    },
+    {
+      "url": "https://www.typescriptlang.org/",
+      "status": 200,
+      "final": "https://www.typescriptlang.org/",
+      "error": "",
+      "ok": true
+    }
+  ]
+}

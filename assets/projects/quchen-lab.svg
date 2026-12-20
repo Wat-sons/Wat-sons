@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 350" width="1120" height="350" role="img" aria-labelledby="lab-title lab-desc">
+  <title id="lab-title">WAT—SONS LAB</title>
+  <desc id="lab-desc">EXPERIMENTAL INTERFACE project cover for QUCHEN's ORBITAL Q profile. An interactive register of shipped projects and open experiments — designed as a small digital laboratory.</desc>
+  <defs>
+    <clipPath id="coverClip"><path d="M 18.75 0.75 H 1119.25 V 331.25 L 1101.25 349.25 H 0.75 V 18.75 Z"/></clipPath>
+    <radialGradient id="coverWash" cx="83%" cy="24%" r="72%">
+      <stop offset="0" stop-color="#E1DDCF" stop-opacity=".8"/>
+      <stop offset=".72" stop-color="#ECE8DC" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#ECE8DC" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="coverGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 H 0 V 32" fill="none" stroke="#CFC8B8" stroke-width="1" stroke-opacity="0.55"/>
+    </pattern>
+    <pattern id="coverGrid-major" width="160" height="160" patternUnits="userSpaceOnUse">
+      <path d="M 160 0 H 0 V 160" fill="none" stroke="#CFC8B8" stroke-width="1" stroke-opacity="0.7425000000000002"/>
+    </pattern>
+
+  </defs>
+  <path d="M 18.75 0.75 H 1119.25 V 331.25 L 1101.25 349.25 H 0.75 V 18.75 Z" fill="#ECE8DC"/>
+  <g clip-path="url(#coverClip)">
+    <rect width="1120" height="350" fill="url(#coverWash)"/>
+  <rect width="1120" height="350" fill="url(#coverGrid)"/>
+  <rect width="1120" height="350" fill="url(#coverGrid-major)"/>
+    <!-- five-node launch path: 02 shipped projects + 03 in-page experiments -->
+    <path d="M 646 260 C 750 262, 850 244, 1052 83" fill="none" stroke="#245C57" stroke-width="1.6" opacity=".6" stroke-dasharray="2 8" stroke-linecap="round"/>
+<g>
+        <rect x="641" y="201" width="62" height="62" fill="#B43D1E"/>
+        <text x="672" y="237" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700" letter-spacing="1" fill="#ECE8DC">01</text>
+      </g>
+<g>
+        <rect x="730" y="179" width="62" height="62" fill="#B43D1E"/>
+        <text x="761" y="215" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700" letter-spacing="1" fill="#ECE8DC">02</text>
+      </g>
+<g>
+        <rect x="819" y="149" width="62" height="62" fill="#ECE8DC" fill-opacity=".72" stroke="#245C57" stroke-width="1.8"/>
+        <text x="850" y="185" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700" letter-spacing="1" fill="#245C57">03</text>
+      </g>
+<g>
+        <rect x="908" y="112" width="62" height="62" fill="#ECE8DC" fill-opacity=".72" stroke="#245C57" stroke-width="1.8"/>
+        <text x="939" y="148" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700" letter-spacing="1" fill="#245C57">04</text>
+      </g>
+<g>
+        <rect x="997" y="74" width="62" height="62" fill="#ECE8DC" fill-opacity=".72" stroke="#245C57" stroke-width="1.8"/>
+        <text x="1028" y="110" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700" letter-spacing="1" fill="#245C57">05</text>
+      </g>
+    <!-- three orbit markers echo the 03 experiments without another label row -->
+    <circle cx="1034" cy="83" r="9" fill="none" stroke="#B43D1E" stroke-width="1.7"/>
+    <circle cx="1056" cy="67" r="4.5" fill="#B43D1E"/>
+    <rect x="645" y="286" width="6" height="6" fill="#B43D1E"/>
+<text x="659" y="292" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="1.25" fill="#B43D1E" text-anchor="start" opacity="1">02 PROJECTS / SHIPPED</text>
+<text x="1072" y="292" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="1.25" fill="#245C57" text-anchor="end" opacity="1">03 EXPERIMENTS / IN-PAGE</text>
+    <!-- annotation lines kept outside the title column -->
+    <path d="M 897 55 H 943 M 897 55 V 77" fill="none" stroke="#58665C" stroke-width="1.2" opacity=".72"/>
+  </g>
+  <path d="M 18.75 0.75 H 1119.25 V 331.25 L 1101.25 349.25 H 0.75 V 18.75 Z" fill="none" stroke="#CEC8B8" stroke-width="1.3"/>
+<text x="48" y="53" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" letter-spacing="1.45" fill="#B43D1E" text-anchor="start" opacity="1">PRJ—04 / EXPERIMENTAL INTERFACE</text>
+<text x="1072" y="53" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#58665C" text-anchor="end" opacity="1">ORBITAL Q / ARCHIVE</text>
+<text x="48" y="128" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="62" font-weight="700" letter-spacing="0.8" fill="#17201C" text-anchor="start" opacity="1">WAT—SONS</text>
+<text x="48" y="194" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="62" font-weight="700" letter-spacing="0.8" fill="#17201C" text-anchor="start" opacity="1">LAB</text>
+<text x="48" y="247" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16.7" font-weight="400" letter-spacing="0.05" fill="#49574F" text-anchor="start" opacity="1">An interactive register of shipped projects and open</text>
+<text x="48" y="270" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16.7" font-weight="400" letter-spacing="0.05" fill="#49574F" text-anchor="start" opacity="1">experiments — designed as a small digital laboratory.</text>
+    <rect x="48" y="306" width="6" height="6" fill="#B43D1E"/>
+<text x="64" y="320" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="1.15" fill="#B43D1E" text-anchor="start" opacity="1">TYPESCRIPT / REACT / VITE</text>
+</svg>

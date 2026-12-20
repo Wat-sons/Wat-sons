@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 150" width="1120" height="150" role="img" aria-labelledby="end-title end-desc">
+  <title id="end-title">END OF TRANSMISSION — Keep exploring. Keep building.</title>
+  <desc id="end-desc">A slim ink footer plate with a small ORBITAL Q seal, the closing line and a fading pixel signal.</desc>
+  <defs>
+    <clipPath id="endClip"><path d="M 16.75 0.75 H 1119.25 V 133.25 L 1103.25 149.25 H 0.75 V 16.75 Z"/></clipPath>
+    <pattern id="endGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 H 0 V 32" fill="none" stroke="#304E4F" stroke-width="1" stroke-opacity="0.3"/>
+    </pattern>
+    <pattern id="endGrid-major" width="160" height="160" patternUnits="userSpaceOnUse">
+      <path d="M 160 0 H 0 V 160" fill="none" stroke="#304E4F" stroke-width="1" stroke-opacity="0.405"/>
+    </pattern>
+  </defs>
+  <path d="M 16.75 0.75 H 1119.25 V 133.25 L 1103.25 149.25 H 0.75 V 16.75 Z" fill="#061416"/>
+  <g clip-path="url(#endClip)">
+  <rect width="1120" height="150" fill="url(#endGrid)"/>
+  <rect width="1120" height="150" fill="url(#endGrid-major)"/>
+  <path d="M 40 25 H 128 V 113 L 116 125 H 28 V 37 Z" fill="none" stroke="#365657" stroke-width="1.6"/>
+  <path d="M 43 35 H 118 V 110 L 113 115 H 38 V 40 Z" fill="none" stroke="#2A4849" stroke-width="1.2"/>
+
+  <g transform="translate(78 75) scale(0.163)" opacity="1">
+    <!-- orbital tracks -->
+    <circle r="178" fill="none" stroke="#6DB8AA" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="1.5 13" opacity=".72"/>
+    <ellipse rx="226" ry="84" transform="rotate(-24)" fill="none" stroke="#6DB8AA" stroke-width="2.2" opacity=".46"/>
+    <rect x="-6" y="-6" width="12" height="12" transform="translate(206.461 -91.922) rotate(45)" fill="#CBA35F"/>
+    <rect x="-6" y="-6" width="12" height="12" transform="translate(-206.461 91.922) rotate(45)" fill="#CBA35F"/>
+
+    <!-- dial -->
+    <g fill="none"><path d="M 94 0 L 112 0" stroke="#CBA35F" stroke-width="2.4" stroke-opacity="0.95" stroke-linecap="butt"/><path d="M 90.797 24.329 L 96.593 25.882" stroke="#547C79" stroke-width="1.4" stroke-opacity="0.7" stroke-linecap="butt"/><path d="M 81.406 47 L 86.603 50" stroke="#547C79" stroke-width="1.4" stroke-opacity="0.7" stroke-linecap="butt"/><path d="M 66.468 66.468 L 73.539 73.539" stroke="#547C79" stroke-width="1.4" stroke-opacity="0.7" stroke-linecap="butt"/><path d="M 47 81.406 L 50 86.603" stroke="#547C79" stroke-width="1.4" stroke-opacity="0.7" stroke-linecap="butt"/><path d="M 24.329 90.797 L 25.882 96.593" stroke="#547C79" stroke-width="1.4" stroke-opacity="0.7" stroke-linecap="butt"/><path d="M 0 94 L 0 112" stroke="#CBA35F" stroke-width="2.4" stroke-opacity="0.95" stroke-linecap="butt"/><path d="M -24.329 90.797 L -25.882 96.593" stroke="#547C79" stroke-width="1.4" stroke-opacity="0.7" stroke-linecap="butt"/><path d="M -47 81.406 L -50 86.603" stroke="#547C79" stroke-width="1.4" stroke-opacity="0.7" stroke-linecap="butt"/><path d="M -66.468 66.468 L -73.539 73.539" stroke="#547C79" stroke-width="1.4" stroke-opacity="0.7" stroke-linecap="butt"/><path d="M -81.406 47 L -86.603 50" stroke="#547C79" stroke-width="1.4" stroke-opacity="0.7" stroke-linecap="butt"/><path d="M -90.797 24.329 L -96.593 25.882" stroke="#547C79" stroke-width="1.4" stroke-opacity="0.7" stroke-linecap="butt"/><path d="M -94 0 L -112 0" stroke="#CBA35F" stroke-width="2.4" stroke-opacity="0.95" stroke-linecap="butt"/><path d="M -90.797 -24.329 L -96.593 -25.882" stroke="#547C79" stroke-width="1.4" stroke-opacity="0.7" stroke-linecap="butt"/><path d="M -81.406 -47 L -86.603 -50" stroke="#547C79" stroke-width="1.4" stroke-opacity="0.7" stroke-linecap="butt"/><path d="M -66.468 -66.468 L -73.539 -73.539" stroke="#547C79" stroke-width="1.4" stroke-opacity="0.7" stroke-linecap="butt"/><path d="M -47 -81.406 L -50 -86.603" stroke="#547C79" stroke-width="1.4" stroke-opacity="0.7" stroke-linecap="butt"/><path d="M -24.329 -90.797 L -25.882 -96.593" stroke="#547C79" stroke-width="1.4" stroke-opacity="0.7" stroke-linecap="butt"/><path d="M 0 -94 L 0 -112" stroke="#CBA35F" stroke-width="2.4" stroke-opacity="0.95" stroke-linecap="butt"/><path d="M 24.329 -90.797 L 25.882 -96.593" stroke="#547C79" stroke-width="1.4" stroke-opacity="0.7" stroke-linecap="butt"/><path d="M 47 -81.406 L 50 -86.603" stroke="#547C79" stroke-width="1.4" stroke-opacity="0.7" stroke-linecap="butt"/><path d="M 66.468 -66.468 L 73.539 -73.539" stroke="#547C79" stroke-width="1.4" stroke-opacity="0.7" stroke-linecap="butt"/><path d="M 81.406 -47 L 86.603 -50" stroke="#547C79" stroke-width="1.4" stroke-opacity="0.7" stroke-linecap="butt"/><path d="M 90.797 -24.329 L 96.593 -25.882" stroke="#547C79" stroke-width="1.4" stroke-opacity="0.7" stroke-linecap="butt"/></g>
+    <circle r="84" fill="none" stroke="#3D6464" stroke-width="2.4"/>
+
+    <!-- Q body: the deliberate gap opens into a pixel-data tail -->
+    <path d="M 58.742 120.438 A 134 134 0 1 1 120.438 58.742" fill="none" stroke="#9AD2C4" stroke-width="20" stroke-linecap="butt"/>
+    <path d="M 72 70 H 124 V 96 H 154 V 123 H 180 V 150 H 206" fill="none" stroke="#CBA35F" stroke-width="13" stroke-linejoin="miter" stroke-linecap="square"/>
+    <rect x="217" y="144" width="12" height="12" fill="#CBA35F"/>
+    <rect x="236" y="161" width="6" height="6" fill="#6DB8AA"/>
+
+    <!-- quiet centre -->
+    <path d="M 0 -39 L 39 0 L 0 39 L -39 0 Z" fill="#0A2022" stroke="#EEE7D5" stroke-width="2.5"/>
+    <rect x="-7" y="-7" width="14" height="14" transform="rotate(45)" fill="#CBA35F"/>
+  </g>
+<text x="155" y="75" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="27" font-weight="700" letter-spacing="4.2" fill="#EEE7D5" text-anchor="start" opacity="1">END OF TRANSMISSION</text>
+<text x="157" y="105" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="600" letter-spacing="2.25" fill="#D8B873" text-anchor="start" opacity="1">KEEP EXPLORING. KEEP BUILDING.</text>
+    <path d="M 918 76 H 1110" fill="none" stroke="#426B6B" stroke-width="1.4"/>
+<rect x="944" y="72" width="8" height="8" fill="#426B6B"/>
+<rect x="958" y="72" width="8" height="8" fill="#6DB8AA"/>
+<rect x="972" y="72" width="8" height="8" fill="#426B6B"/>
+<rect x="986" y="72" width="8" height="8" fill="#6DB8AA"/>
+<rect x="1000" y="72" width="8" height="8" fill="#CBA35F"/>
+<rect x="1014" y="72" width="8" height="8" fill="#426B6B"/>
+<rect x="1028" y="72" width="8" height="8" fill="#6DB8AA"/>
+<rect x="1042" y="72" width="8" height="8" fill="#CBA35F"/>
+  </g>
+  <path d="M 16.75 0.75 H 1119.25 V 133.25 L 1103.25 149.25 H 0.75 V 16.75 Z" fill="none" stroke="#35595A" stroke-width="1.3"/>
+</svg>

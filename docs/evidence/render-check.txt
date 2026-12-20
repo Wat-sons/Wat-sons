@@ -1,0 +1,9 @@
+PASS assets/activity.svg 1120x210 · 10 text nodes · overflow=0
+PASS assets/banner.svg 1280x400 · 4 text nodes · overflow=0
+PASS assets/end-of-transmission.svg 1120x150 · 2 text nodes · overflow=0
+PASS assets/orbital-q.svg 640x640 · 2 text nodes · overflow=0
+PASS assets/projects/deal-radar.svg 1120x350 · 12 text nodes · overflow=0
+PASS assets/projects/flightly.svg 1120x350 · 14 text nodes · overflow=0
+PASS assets/projects/quchen-lab.svg 1120x350 · 14 text nodes · overflow=0
+PASS assets/projects/xcpc-vp-tracker.svg 1120x350 · 8 text nodes · overflow=0
+All SVG assets render inside their viewBoxes.

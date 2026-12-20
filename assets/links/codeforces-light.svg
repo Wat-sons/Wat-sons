@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 143 40" width="143" height="40" role="img" aria-label="Codeforces">
-  <title>Codeforces</title>
-  <rect x=".5" y=".5" width="142" height="39" rx="9" fill="#F6F8FA" stroke="#D0D7DE"/>
-  <g transform="translate(14 10.5) scale(0.7917)"><rect x="0" y="7.5" width="6" height="13.5" rx="1" fill="#B8860B"/><rect x="9" y="3" width="6" height="18" rx="1" fill="#1C97D3"/><rect x="18" y="10.5" width="6" height="10.5" rx="1" fill="#BA1F23"/></g>
-  <text x="42" y="24.9" font-family="-apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif"
-        font-size="14" font-weight="600" fill="#1F2328">Codeforces</text>
-</svg>

@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 350" width="1120" height="350" role="img" aria-labelledby="xcpc-title xcpc-desc">
+  <title id="xcpc-title">XCPC-VP TRACKER</title>
+  <desc id="xcpc-desc">COMPETITIVE PROGRAMMING project cover for QUCHEN's ORBITAL Q profile. A local-first practice board for XCPC virtual contests — built to turn scattered solutions into visible progress.</desc>
+  <defs>
+    <clipPath id="coverClip"><path d="M 18.75 0.75 H 1119.25 V 331.25 L 1101.25 349.25 H 0.75 V 18.75 Z"/></clipPath>
+    <radialGradient id="coverWash" cx="83%" cy="24%" r="72%">
+      <stop offset="0" stop-color="#103639" stop-opacity=".8"/>
+      <stop offset=".72" stop-color="#071A1C" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#071A1C" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="coverGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 H 0 V 32" fill="none" stroke="#284A4C" stroke-width="1" stroke-opacity="0.42"/>
+    </pattern>
+    <pattern id="coverGrid-major" width="160" height="160" patternUnits="userSpaceOnUse">
+      <path d="M 160 0 H 0 V 160" fill="none" stroke="#284A4C" stroke-width="1" stroke-opacity="0.5670000000000001"/>
+    </pattern>
+
+  </defs>
+  <path d="M 18.75 0.75 H 1119.25 V 331.25 L 1101.25 349.25 H 0.75 V 18.75 Z" fill="#071A1C"/>
+  <g clip-path="url(#coverClip)">
+    <rect width="1120" height="350" fill="url(#coverWash)"/>
+  <rect width="1120" height="350" fill="url(#coverGrid)"/>
+  <rect width="1120" height="350" fill="url(#coverGrid-major)"/>
+    <!-- practice matrix: quiet cells, a few active cells, one gold trajectory -->
+    <g>
+      <path d="M 987.5 103.5 L 915.5 139.5 L 843.5 175.5 L 771.5 211.5 L 699.5 247.5" fill="none" stroke="#D3AE68" stroke-width="2.4" stroke-opacity=".9"/>
+<circle cx="987.5" cy="103.5" r="3.2" fill="#D3AE68"/>
+<circle cx="915.5" cy="139.5" r="3.2" fill="#D3AE68"/>
+<circle cx="843.5" cy="175.5" r="3.2" fill="#D3AE68"/>
+<circle cx="771.5" cy="211.5" r="3.2" fill="#D3AE68"/>
+<circle cx="699.5" cy="247.5" r="3.2" fill="#D3AE68"/>
+<rect x="650" y="90" width="27" height="27" fill="none" stroke="#2C4D4E" stroke-width="1.4"/>
+<rect x="686" y="90" width="27" height="27" fill="#6DB8AA" fill-opacity=".78"/>
+<rect x="689" y="93" width="21" height="21" fill="none" stroke="#071A1C" stroke-opacity=".18" stroke-width="1"/>
+<rect x="722" y="90" width="27" height="27" fill="#6DB8AA" fill-opacity=".78"/>
+<rect x="725" y="93" width="21" height="21" fill="none" stroke="#071A1C" stroke-opacity=".18" stroke-width="1"/>
+<rect x="758" y="90" width="27" height="27" fill="none" stroke="#2C4D4E" stroke-width="1.4"/>
+<rect x="794" y="90" width="27" height="27" fill="#6DB8AA" fill-opacity=".78"/>
+<rect x="797" y="93" width="21" height="21" fill="none" stroke="#071A1C" stroke-opacity=".18" stroke-width="1"/>
+<rect x="830" y="90" width="27" height="27" fill="#6DB8AA" fill-opacity=".78"/>
+<rect x="833" y="93" width="21" height="21" fill="none" stroke="#071A1C" stroke-opacity=".18" stroke-width="1"/>
+<rect x="866" y="90" width="27" height="27" fill="none" stroke="#2C4D4E" stroke-width="1.4"/>
+<rect x="902" y="90" width="27" height="27" fill="#6DB8AA" fill-opacity=".78"/>
+<rect x="905" y="93" width="21" height="21" fill="none" stroke="#071A1C" stroke-opacity=".18" stroke-width="1"/>
+<rect x="938" y="90" width="27" height="27" fill="none" stroke="#2C4D4E" stroke-width="1.4"/>
+<rect x="974" y="90" width="27" height="27" fill="#D3AE68"/>
+<path d="M 980 111 V 96 H 995" fill="none" stroke="#071A1C" stroke-width="2"/>
+<rect x="650" y="126" width="27" height="27" fill="#6DB8AA" fill-opacity=".78"/>
+<rect x="653" y="129" width="21" height="21" fill="none" stroke="#071A1C" stroke-opacity=".18" stroke-width="1"/>
+<rect x="686" y="126" width="27" height="27" fill="none" stroke="#2C4D4E" stroke-width="1.4"/>
+<rect x="722" y="126" width="27" height="27" fill="#6DB8AA" fill-opacity=".78"/>
+<rect x="725" y="129" width="21" height="21" fill="none" stroke="#071A1C" stroke-opacity=".18" stroke-width="1"/>
+<rect x="758" y="126" width="27" height="27" fill="#6DB8AA" fill-opacity=".78"/>
+<rect x="761" y="129" width="21" height="21" fill="none" stroke="#071A1C" stroke-opacity=".18" stroke-width="1"/>
+<rect x="794" y="126" width="27" height="27" fill="none" stroke="#2C4D4E" stroke-width="1.4"/>
+<rect x="830" y="126" width="27" height="27" fill="#6DB8AA" fill-opacity=".78"/>
+<rect x="833" y="129" width="21" height="21" fill="none" stroke="#071A1C" stroke-opacity=".18" stroke-width="1"/>
+<rect x="866" y="126" width="27" height="27" fill="none" stroke="#2C4D4E" stroke-width="1.4"/>
+<rect x="902" y="126" width="27" height="27" fill="#D3AE68"/>
+<path d="M 908 147 V 132 H 923" fill="none" stroke="#071A1C" stroke-width="2"/>
+<rect x="938" y="126" width="27" height="27" fill="none" stroke="#2C4D4E" stroke-width="1.4"/>
+<rect x="974" y="126" width="27" height="27" fill="none" stroke="#2C4D4E" stroke-width="1.4"/>
+<rect x="650" y="162" width="27" height="27" fill="none" stroke="#2C4D4E" stroke-width="1.4"/>
+<rect x="686" y="162" width="27" height="27" fill="#6DB8AA" fill-opacity=".78"/>
+<rect x="689" y="165" width="21" height="21" fill="none" stroke="#071A1C" stroke-opacity=".18" stroke-width="1"/>
+<rect x="722" y="162" width="27" height="27" fill="none" stroke="#2C4D4E" stroke-width="1.4"/>
+<rect x="758" y="162" width="27" height="27" fill="none" stroke="#2C4D4E" stroke-width="1.4"/>
+<rect x="794" y="162" width="27" height="27" fill="#6DB8AA" fill-opacity=".78"/>
+<rect x="797" y="165" width="21" height="21" fill="none" stroke="#071A1C" stroke-opacity=".18" stroke-width="1"/>
+<rect x="830" y="162" width="27" height="27" fill="#D3AE68"/>
+<path d="M 836 183 V 168 H 851" fill="none" stroke="#071A1C" stroke-width="2"/>
+<rect x="866" y="162" width="27" height="27" fill="#6DB8AA" fill-opacity=".78"/>
+<rect x="869" y="165" width="21" height="21" fill="none" stroke="#071A1C" stroke-opacity=".18" stroke-width="1"/>
+<rect x="902" y="162" width="27" height="27" fill="none" stroke="#2C4D4E" stroke-width="1.4"/>
+<rect x="938" y="162" width="27" height="27" fill="#6DB8AA" fill-opacity=".78"/>
+<rect x="941" y="165" width="21" height="21" fill="none" stroke="#071A1C" stroke-opacity=".18" stroke-width="1"/>
+<rect x="974" y="162" width="27" height="27" fill="#6DB8AA" fill-opacity=".78"/>
+<rect x="977" y="165" width="21" height="21" fill="none" stroke="#071A1C" stroke-opacity=".18" stroke-width="1"/>
+<rect x="650" y="198" width="27" height="27" fill="none" stroke="#2C4D4E" stroke-width="1.4"/>
+<rect x="686" y="198" width="27" height="27" fill="none" stroke="#2C4D4E" stroke-width="1.4"/>
+<rect x="722" y="198" width="27" height="27" fill="#6DB8AA" fill-opacity=".78"/>
+<rect x="725" y="201" width="21" height="21" fill="none" stroke="#071A1C" stroke-opacity=".18" stroke-width="1"/>
+<rect x="758" y="198" width="27" height="27" fill="#D3AE68"/>
+<path d="M 764 219 V 204 H 779" fill="none" stroke="#071A1C" stroke-width="2"/>
+<rect x="794" y="198" width="27" height="27" fill="#6DB8AA" fill-opacity=".78"/>
+<rect x="797" y="201" width="21" height="21" fill="none" stroke="#071A1C" stroke-opacity=".18" stroke-width="1"/>
+<rect x="830" y="198" width="27" height="27" fill="none" stroke="#2C4D4E" stroke-width="1.4"/>
+<rect x="866" y="198" width="27" height="27" fill="#6DB8AA" fill-opacity=".78"/>
+<rect x="869" y="201" width="21" height="21" fill="none" stroke="#071A1C" stroke-opacity=".18" stroke-width="1"/>
+<rect x="902" y="198" width="27" height="27" fill="none" stroke="#2C4D4E" stroke-width="1.4"/>
+<rect x="938" y="198" width="27" height="27" fill="none" stroke="#2C4D4E" stroke-width="1.4"/>
+<rect x="974" y="198" width="27" height="27" fill="#6DB8AA" fill-opacity=".78"/>
+<rect x="977" y="201" width="21" height="21" fill="none" stroke="#071A1C" stroke-opacity=".18" stroke-width="1"/>
+<rect x="650" y="234" width="27" height="27" fill="#6DB8AA" fill-opacity=".78"/>
+<rect x="653" y="237" width="21" height="21" fill="none" stroke="#071A1C" stroke-opacity=".18" stroke-width="1"/>
+<rect x="686" y="234" width="27" height="27" fill="#D3AE68"/>
+<path d="M 692 255 V 240 H 707" fill="none" stroke="#071A1C" stroke-width="2"/>
+<rect x="722" y="234" width="27" height="27" fill="none" stroke="#2C4D4E" stroke-width="1.4"/>
+<rect x="758" y="234" width="27" height="27" fill="none" stroke="#2C4D4E" stroke-width="1.4"/>
+<rect x="794" y="234" width="27" height="27" fill="#6DB8AA" fill-opacity=".78"/>
+<rect x="797" y="237" width="21" height="21" fill="none" stroke="#071A1C" stroke-opacity=".18" stroke-width="1"/>
+<rect x="830" y="234" width="27" height="27" fill="#6DB8AA" fill-opacity=".78"/>
+<rect x="833" y="237" width="21" height="21" fill="none" stroke="#071A1C" stroke-opacity=".18" stroke-width="1"/>
+<rect x="866" y="234" width="27" height="27" fill="none" stroke="#2C4D4E" stroke-width="1.4"/>
+<rect x="902" y="234" width="27" height="27" fill="#6DB8AA" fill-opacity=".78"/>
+<rect x="905" y="237" width="21" height="21" fill="none" stroke="#071A1C" stroke-opacity=".18" stroke-width="1"/>
+<rect x="938" y="234" width="27" height="27" fill="none" stroke="#2C4D4E" stroke-width="1.4"/>
+<rect x="974" y="234" width="27" height="27" fill="none" stroke="#2C4D4E" stroke-width="1.4"/>
+    </g>
+    <path d="M 644 81 H 690 M 644 81 V 114 M 1076 293 H 1030 M 1076 293 V 260" fill="none" stroke="#7C9B93" stroke-width="1.3" opacity=".7"/>
+<text x="652" y="303" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" letter-spacing="1.5" fill="#7C9B93" text-anchor="start" opacity="1">PRACTICE TRACE / 01</text>
+  </g>
+  <path d="M 18.75 0.75 H 1119.25 V 331.25 L 1101.25 349.25 H 0.75 V 18.75 Z" fill="none" stroke="#2C4D4E" stroke-width="1.3"/>
+<text x="48" y="53" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" letter-spacing="1.45" fill="#6DB8AA" text-anchor="start" opacity="1">PRJ—01 / COMPETITIVE PROGRAMMING</text>
+<text x="1072" y="53" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#7C9B93" text-anchor="end" opacity="1">ORBITAL Q / ARCHIVE</text>
+<text x="48" y="128" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="62" font-weight="700" letter-spacing="0.8" fill="#EEE7D5" text-anchor="start" opacity="1">XCPC-VP</text>
+<text x="48" y="194" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="62" font-weight="700" letter-spacing="0.8" fill="#EEE7D5" text-anchor="start" opacity="1">TRACKER</text>
+<text x="48" y="247" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16.7" font-weight="400" letter-spacing="0.05" fill="#B9CEC5" text-anchor="start" opacity="1">A local-first practice board for XCPC virtual contests —</text>
+<text x="48" y="270" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16.7" font-weight="400" letter-spacing="0.05" fill="#B9CEC5" text-anchor="start" opacity="1">built to turn scattered solutions into visible progress.</text>
+    <rect x="48" y="306" width="6" height="6" fill="#6DB8AA"/>
+<text x="64" y="320" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="1.15" fill="#6DB8AA" text-anchor="start" opacity="1">JAVASCRIPT / PYTHON / LOCAL-FIRST</text>
+</svg>

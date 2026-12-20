@@ -1,0 +1,50 @@
+PASS  assets/banner.svg exists and is a lean SVG (8048 bytes)
+PASS  assets/orbital-q.svg exists and is a lean SVG (6944 bytes)
+PASS  assets/activity.svg exists and is a lean SVG (6294 bytes)
+PASS  assets/end-of-transmission.svg exists and is a lean SVG (6737 bytes)
+PASS  assets/projects/xcpc-vp-tracker.svg exists and is a lean SVG (11473 bytes)
+PASS  assets/projects/flightly.svg exists and is a lean SVG (6911 bytes)
+PASS  assets/projects/deal-radar.svg exists and is a lean SVG (7892 bytes)
+PASS  assets/projects/quchen-lab.svg exists and is a lean SVG (6198 bytes)
+PASS  8 SVG files have matching viewBox/dimensions, title/description and no external payloads
+PASS  README contains heading: ## 01 — ABOUT ME
+PASS  README contains heading: ## 02 — TECH STACK
+PASS  README contains heading: ## 03 — SELECTED PROJECTS
+PASS  README contains heading: ## 04 — COMPETITIVE PROGRAMMING
+PASS  README contains heading: ## 05 — GITHUB ACTIVITY
+PASS  README contains heading: ## 06 — CONNECT
+PASS  README has four numbered project entries
+PASS  one well-formed details/summary record
+PASS  summary element is paired
+PASS  README has no scripts or CSS injection
+PASS  README has no trailing whitespace
+PASS  no third-party badge, stat or snake template remains
+PASS  README relative reference resolves: .github/workflows/activity.yml
+PASS  README relative reference resolves: assets/activity.svg
+PASS  README relative reference resolves: assets/banner.svg
+PASS  README relative reference resolves: assets/end-of-transmission.svg
+PASS  README relative reference resolves: assets/orbital-q.svg
+PASS  README relative reference resolves: assets/projects/deal-radar.svg
+PASS  README relative reference resolves: assets/projects/flightly.svg
+PASS  README relative reference resolves: assets/projects/quchen-lab.svg
+PASS  README relative reference resolves: assets/projects/xcpc-vp-tracker.svg
+PASS  README supplies descriptive alt text for its eight images (8 found)
+PASS  every README image has meaningful alt text
+PASS  activity workflow exists
+PASS  activity workflow includes: tools/build-activity.mjs
+PASS  activity workflow includes: GITHUB_TOKEN
+PASS  activity workflow includes: contents: write
+PASS  activity workflow includes: workflow_dispatch:
+PASS  activity workflow includes: schedule:
+PASS  README uses only local relative paths for images
+PASS  all 24 text/background token pairs pass 4.5:1 (lowest 4.73:1 — Lab accent on paper)
+PASS  obsolete link-button assets removed
+PASS  obsolete link-button generator removed
+PASS  obsolete snake workflow removed
+PASS  new workflow does not depend on snake generation
+
+Summary
+- 9 distinct relative references checked
+- 41 external URL occurrences remain in README (link reachability is checked separately)
+
+All static profile checks passed (8 SVGs, 24 contrast pairs).
