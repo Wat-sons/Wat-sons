@@ -110,9 +110,22 @@ The [interactive archive](https://wat-sons.github.io/#competition) on my persona
 
 ## 05 — GITHUB ACTIVITY
 
-<img src="assets/activity.svg" alt="QUCHEN public GitHub activity — contributions, active days, longest streak and public repositories over the last year." width="100%">
+<img src="assets/activity.svg" alt="QUCHEN live public GitHub activity board — a 26-week contribution heatmap, today / last-7-days / current-streak counters, and the latest public activity." width="100%">
 
-Public contributions only, refreshed weekly by [the activity workflow](.github/workflows/activity.yml). If the plate ever fails to load, the [live contribution calendar](https://github.com/Wat-sons) is the source of truth.
+<!-- ACTIVITY:START -->
+**Latest public activity** — public GitHub events, newest first
+
+- 2026-12-24 · [Wat-sons/Wat-sons.github.io](https://github.com/Wat-sons/Wat-sons.github.io) — pushed to main
+- 2026-12-22 · [Wat-sons/flightly](https://github.com/Wat-sons/flightly) — pushed to main
+- 2026-12-22 · [Wat-sons/wat-sons-lab](https://github.com/Wat-sons/wat-sons-lab) — pushed to main
+
+**Recently pushed**
+- 2026-12-26 · [flightly](https://github.com/Wat-sons/flightly) — TypeScript
+- 2026-12-26 · [Wat-sons.github.io](https://github.com/Wat-sons/Wat-sons.github.io) — JavaScript
+- 2026-12-25 · [deal-radar](https://github.com/Wat-sons/deal-radar) — Python
+<!-- ACTIVITY:END -->
+
+The board and the feed above are rebuilt from the GitHub public API **every 3 hours** by [the activity workflow](.github/workflows/activity.yml) — they change as public activity changes; it is not a static badge. Public contributions only; private activity is never included. If the image fails to load, the [live contribution calendar](https://github.com/Wat-sons?tab=overview) is the source of truth. [How the board works →](docs/ACTIVITY-BOARD.md)
 
 ## 06 — CONNECT
 

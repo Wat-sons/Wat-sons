@@ -1,49 +1,265 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 210" width="1120" height="210" role="img" aria-labelledby="activity-title activity-desc">
-  <title id="activity-title">QUCHEN — public GitHub activity, last 365 days</title>
-  <desc id="activity-desc">325 public contributions across 39 active days, a longest streak of 15 days, and 8 public non-fork repositories. Weekly contribution trace from 2025-12-21 to 2026-12-21. Generated 2026-12-21.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 360" width="1120" height="360" role="img" aria-labelledby="activity-title activity-desc">
+  <title id="activity-title">QUCHEN — live public GitHub activity board, 2025-12-21 to 2026-12-26</title>
+  <desc id="activity-desc">355 public contributions across 44 active days, a longest streak of 20 days, 20-day current streak, 56 in the last 7 days, 3 today, 8 public non-fork repositories. Board through 2026-12-26; generated from public GitHub data on 2026-12-26. Latest activity: Wat-sons/Wat-sons.github.io pushed to main (2026-12-24); Wat-sons/flightly pushed to main (2026-12-22); Wat-sons/wat-sons-lab pushed to main (2026-12-22); Wat-sons/Wat-sons starred (2026-12-21)</desc>
   <defs>
-    <clipPath id="activityClip"><path d="M 18.75 0.75 H 1119.25 V 191.25 L 1101.25 209.25 H 0.75 V 18.75 Z"/></clipPath>
+    <clipPath id="activityClip"><path d="M 18.75 0.75 H 1119.25 V 341.25 L 1101.25 359.25 H 0.75 V 18.75 Z"/></clipPath>
     <radialGradient id="activityWash" cx="86%" cy="22%" r="76%">
       <stop offset="0" stop-color="#123A3D" stop-opacity=".53"/>
       <stop offset=".62" stop-color="#0A2224" stop-opacity=".16"/>
       <stop offset="1" stop-color="#061416" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="traceFill" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#6DB8AA" stop-opacity=".18"/>
-      <stop offset="1" stop-color="#6DB8AA" stop-opacity="0"/>
-    </linearGradient>
     <pattern id="activityGrid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 H 0 V 32" fill="none" stroke="#284546" stroke-width="1" stroke-opacity=".36"/>
+      <path d="M 32 0 H 0 V 32" fill="none" stroke="#284546" stroke-width="1" stroke-opacity=".30"/>
     </pattern>
   </defs>
-  <path d="M 18.75 0.75 H 1119.25 V 191.25 L 1101.25 209.25 H 0.75 V 18.75 Z" fill="#061416"/>
+  <path d="M 18.75 0.75 H 1119.25 V 341.25 L 1101.25 359.25 H 0.75 V 18.75 Z" fill="#061416"/>
   <g clip-path="url(#activityClip)">
-    <rect width="1120" height="210" fill="url(#activityWash)"/>
-    <rect width="1120" height="210" fill="url(#activityGrid)"/>
+    <rect width="1120" height="360" fill="url(#activityWash)"/>
+    <rect width="1120" height="360" fill="url(#activityGrid)"/>
 
-    <!-- left: the reading, not a third-party badge -->
-    <text x="48" y="45" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="1.55" fill="#6DB8AA" text-anchor="start">PUBLIC ACTIVITY / ROLLING 365 DAYS</text>
-    <text x="45" y="126" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="82" font-weight="700" letter-spacing="-1.6" fill="#EEE7D5" text-anchor="start">325</text>
-    <text x="203" y="90" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="700" letter-spacing="1.25" fill="#EEE7D5" text-anchor="start">CONTRIBUTIONS</text>
-    <text x="203" y="116" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" letter-spacing="0.85" fill="#C6D7CF" text-anchor="start">39 ACTIVE DAYS</text>
-    <text x="203" y="140" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" letter-spacing="0.85" fill="#C6D7CF" text-anchor="start">15-DAY LONGEST STREAK</text>
-    <rect x="48" y="160" width="6" height="6" fill="#CBA35F"/>
-    <text x="64" y="167" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" letter-spacing="1" fill="#7F9F97" text-anchor="start">8 PUBLIC REPOSITORIES / GENERATED 2026-12-21</text>
-    <path d="M 510 40 V 180" fill="none" stroke="#315455" stroke-width="1.2"/>
+    <!-- left: current readings -->
+    <text x="48" y="44" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="1.45" fill="#6DB8AA" text-anchor="start">PUBLIC ACTIVITY / LIVE SIGNAL</text>
+    <text x="432" y="44" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" letter-spacing="1.1" fill="#7F9F97" text-anchor="end">AUTO / 3H</text>
+    <text x="45" y="130" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="82" font-weight="700" letter-spacing="-1.6" fill="#EEE7D5" text-anchor="start">355</text>
+    <text x="203" y="94" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="700" letter-spacing="1.1" fill="#EEE7D5" text-anchor="start">CONTRIBUTIONS / 365 DAYS</text>
+    <text x="203" y="118" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" letter-spacing="0.85" fill="#C6D7CF" text-anchor="start">44 ACTIVE DAYS</text>
+    <text x="203" y="140" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" letter-spacing="0.85" fill="#C6D7CF" text-anchor="start">20-DAY LONGEST STREAK</text>
+    <path d="M 48 166 H 432" fill="none" stroke="#315455" stroke-width="1"/>
 
-    <!-- right: 53 weekly readings drawn as one quiet signal trace -->
-    <text x="1070" y="45" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" letter-spacing="1.35" fill="#7F9F97" text-anchor="end">WEEKLY TRACE / 53 WEEKS</text>
-    <path d="M 548 164 H 1070" stroke="#315455" stroke-width="1" stroke-opacity="0.85"/>
-    <path d="M 548 117.5 H 1070" stroke="#315455" stroke-width="1" stroke-opacity="0.45"/>
-    <path d="M 548 71 H 1070" stroke="#315455" stroke-width="1" stroke-opacity="0.45"/>
-    <path d="M 548 158 L 558.04 161 L 568.08 158 L 578.12 164 L 588.15 164 L 598.19 164 L 608.23 164 L 618.27 164 L 628.31 164 L 638.35 164 L 648.38 161 L 658.42 164 L 668.46 164 L 678.5 164 L 688.54 164 L 698.58 164 L 708.62 164 L 718.65 164 L 728.69 164 L 738.73 164 L 748.77 164 L 758.81 164 L 768.85 164 L 778.88 164 L 788.92 129.5 L 798.96 104 L 809 137 L 819.04 129.5 L 829.08 144.5 L 839.12 137 L 849.15 164 L 859.19 164 L 869.23 164 L 879.27 164 L 889.31 164 L 899.35 164 L 909.38 164 L 919.42 164 L 929.46 164 L 939.5 164 L 949.54 71 L 959.58 143 L 969.62 164 L 979.65 164 L 989.69 164 L 999.73 164 L 1009.77 164 L 1019.81 164 L 1029.85 161 L 1039.88 164 L 1049.92 135.5 L 1059.96 81.5 L 1070 125 L 1070 164 L 548 164 Z" fill="url(#traceFill)"/>
-    <path d="M 548 158 L 558.04 161 L 568.08 158 L 578.12 164 L 588.15 164 L 598.19 164 L 608.23 164 L 618.27 164 L 628.31 164 L 638.35 164 L 648.38 161 L 658.42 164 L 668.46 164 L 678.5 164 L 688.54 164 L 698.58 164 L 708.62 164 L 718.65 164 L 728.69 164 L 738.73 164 L 748.77 164 L 758.81 164 L 768.85 164 L 778.88 164 L 788.92 129.5 L 798.96 104 L 809 137 L 819.04 129.5 L 829.08 144.5 L 839.12 137 L 849.15 164 L 859.19 164 L 869.23 164 L 879.27 164 L 889.31 164 L 899.35 164 L 909.38 164 L 919.42 164 L 929.46 164 L 939.5 164 L 949.54 71 L 959.58 143 L 969.62 164 L 979.65 164 L 989.69 164 L 999.73 164 L 1009.77 164 L 1019.81 164 L 1029.85 161 L 1039.88 164 L 1049.92 135.5 L 1059.96 81.5 L 1070 125" fill="none" stroke="#9AD2C4" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
-    <circle cx="949.54" cy="71" r="9" fill="none" stroke="#CBA35F" stroke-width="1.5" opacity=".65"/>
-    <circle cx="949.54" cy="71" r="4.2" fill="#CBA35F"/>
-    <text x="959.54" y="80" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#CBA35F" text-anchor="start">PEAK 62</text>
-    <circle cx="1070" cy="125" r="3.2" fill="#EEE7D5"/>
-    <text x="548" y="193" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="500" letter-spacing="0.8" fill="#7F9F97" text-anchor="start">2025-12-21 → 2026-12-21</text>
-    <text x="1070" y="193" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" letter-spacing="1.05" fill="#7F9F97" text-anchor="end">PUBLIC CONTRIBUTIONS / GITHUB</text>
+    <!-- three live counters -->
+    <text x="48" y="192" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-0.8" fill="#EEE7D5" text-anchor="start">3</text>
+    <text x="48" y="212" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#6DB8AA" text-anchor="start">TODAY</text>
+    <text x="170" y="192" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-0.8" fill="#EEE7D5" text-anchor="start">56</text>
+    <text x="170" y="212" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#6DB8AA" text-anchor="start">LAST 7 DAYS</text>
+    <text x="292" y="192" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-0.8" fill="#EEE7D5" text-anchor="start">20</text>
+    <text x="292" y="212" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#6DB8AA" text-anchor="start">CURRENT STREAK</text>
+
+    <path d="M 48 234 H 432" fill="none" stroke="#315455" stroke-width="1"/>
+    <rect x="48" y="253" width="6" height="6" fill="#CBA35F"/>
+    <text x="64" y="260" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" letter-spacing="0.9" fill="#C6D7CF" text-anchor="start">8 PUBLIC REPOSITORIES</text>
+    <text x="48" y="287" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="0.9" fill="#7F9F97" text-anchor="start">LAST ACTIVE 2026-12-26</text>
+    <text x="48" y="309" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="0.9" fill="#7F9F97" text-anchor="start">DATA THROUGH 2026-12-26</text>
+    <text x="48" y="332" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" letter-spacing="0.9" fill="#7F9F97" text-anchor="start">PUBLIC CONTRIBUTIONS ONLY</text>
+
+    <path d="M 462 34 V 326" fill="none" stroke="#315455" stroke-width="1.2"/>
+
+    <!-- right: real 26-week contribution heatmap -->
+    <text x="500" y="44" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="1.3" fill="#6DB8AA" text-anchor="start">CONTRIBUTION HEATMAP / 26 WEEKS</text>
+    <text x="500" y="68" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" letter-spacing="1" fill="#7F9F97" text-anchor="start">JUN</text>
+    <text x="538" y="68" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" letter-spacing="1" fill="#7F9F97" text-anchor="start">JUL</text>
+    <text x="595" y="68" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" letter-spacing="1" fill="#7F9F97" text-anchor="start">AUG</text>
+    <text x="690" y="68" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" letter-spacing="1" fill="#7F9F97" text-anchor="start">SEP</text>
+    <text x="766" y="68" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" letter-spacing="1" fill="#7F9F97" text-anchor="start">OCT</text>
+    <text x="842" y="68" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" letter-spacing="1" fill="#7F9F97" text-anchor="start">NOV</text>
+    <text x="937" y="68" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" letter-spacing="1" fill="#7F9F97" text-anchor="start">DEC</text>
+    <rect x="500" y="84" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-06-28 · 0 public contributions</title></rect>
+    <rect x="500" y="103" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-06-29 · 0 public contributions</title></rect>
+    <rect x="500" y="122" width="15" height="15" rx="2.5" fill="#CBA35F"><title>2026-06-30 · 11 public contributions</title></rect>
+    <rect x="500" y="141" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-07-01 · 0 public contributions</title></rect>
+    <rect x="500" y="160" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-07-02 · 0 public contributions</title></rect>
+    <rect x="500" y="179" width="15" height="15" rx="2.5" fill="#CBA35F"><title>2026-07-03 · 12 public contributions</title></rect>
+    <rect x="500" y="198" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-07-04 · 0 public contributions</title></rect>
+    <rect x="519" y="84" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-07-05 · 0 public contributions</title></rect>
+    <rect x="519" y="103" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-07-06 · 0 public contributions</title></rect>
+    <rect x="519" y="122" width="15" height="15" rx="2.5" fill="#CBA35F"><title>2026-07-07 · 13 public contributions</title></rect>
+    <rect x="519" y="141" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-07-08 · 0 public contributions</title></rect>
+    <rect x="519" y="160" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-07-09 · 0 public contributions</title></rect>
+    <rect x="519" y="179" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-07-10 · 0 public contributions</title></rect>
+    <rect x="519" y="198" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-07-11 · 0 public contributions</title></rect>
+    <rect x="538" y="84" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-07-12 · 0 public contributions</title></rect>
+    <rect x="538" y="103" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-07-13 · 0 public contributions</title></rect>
+    <rect x="538" y="122" width="15" height="15" rx="2.5" fill="#CBA35F"><title>2026-07-14 · 18 public contributions</title></rect>
+    <rect x="538" y="141" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-07-15 · 0 public contributions</title></rect>
+    <rect x="538" y="160" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-07-16 · 0 public contributions</title></rect>
+    <rect x="538" y="179" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-07-17 · 0 public contributions</title></rect>
+    <rect x="538" y="198" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-07-18 · 0 public contributions</title></rect>
+    <rect x="557" y="84" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-07-19 · 0 public contributions</title></rect>
+    <rect x="557" y="103" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-07-20 · 0 public contributions</title></rect>
+    <rect x="557" y="122" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-07-21 · 0 public contributions</title></rect>
+    <rect x="557" y="141" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-07-22 · 0 public contributions</title></rect>
+    <rect x="557" y="160" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-07-23 · 0 public contributions</title></rect>
+    <rect x="557" y="179" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-07-24 · 0 public contributions</title></rect>
+    <rect x="557" y="198" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-07-25 · 0 public contributions</title></rect>
+    <rect x="576" y="84" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-07-26 · 0 public contributions</title></rect>
+    <rect x="576" y="103" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-07-27 · 0 public contributions</title></rect>
+    <rect x="576" y="122" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-07-28 · 0 public contributions</title></rect>
+    <rect x="576" y="141" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-07-29 · 0 public contributions</title></rect>
+    <rect x="576" y="160" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-07-30 · 0 public contributions</title></rect>
+    <rect x="576" y="179" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-07-31 · 0 public contributions</title></rect>
+    <rect x="576" y="198" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-08-01 · 0 public contributions</title></rect>
+    <rect x="595" y="84" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-08-02 · 0 public contributions</title></rect>
+    <rect x="595" y="103" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-08-03 · 0 public contributions</title></rect>
+    <rect x="595" y="122" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-08-04 · 0 public contributions</title></rect>
+    <rect x="595" y="141" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-08-05 · 0 public contributions</title></rect>
+    <rect x="595" y="160" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-08-06 · 0 public contributions</title></rect>
+    <rect x="595" y="179" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-08-07 · 0 public contributions</title></rect>
+    <rect x="595" y="198" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-08-08 · 0 public contributions</title></rect>
+    <rect x="614" y="84" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-08-09 · 0 public contributions</title></rect>
+    <rect x="614" y="103" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-08-10 · 0 public contributions</title></rect>
+    <rect x="614" y="122" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-08-11 · 0 public contributions</title></rect>
+    <rect x="614" y="141" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-08-12 · 0 public contributions</title></rect>
+    <rect x="614" y="160" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-08-13 · 0 public contributions</title></rect>
+    <rect x="614" y="179" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-08-14 · 0 public contributions</title></rect>
+    <rect x="614" y="198" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-08-15 · 0 public contributions</title></rect>
+    <rect x="633" y="84" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-08-16 · 0 public contributions</title></rect>
+    <rect x="633" y="103" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-08-17 · 0 public contributions</title></rect>
+    <rect x="633" y="122" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-08-18 · 0 public contributions</title></rect>
+    <rect x="633" y="141" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-08-19 · 0 public contributions</title></rect>
+    <rect x="633" y="160" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-08-20 · 0 public contributions</title></rect>
+    <rect x="633" y="179" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-08-21 · 0 public contributions</title></rect>
+    <rect x="633" y="198" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-08-22 · 0 public contributions</title></rect>
+    <rect x="652" y="84" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-08-23 · 0 public contributions</title></rect>
+    <rect x="652" y="103" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-08-24 · 0 public contributions</title></rect>
+    <rect x="652" y="122" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-08-25 · 0 public contributions</title></rect>
+    <rect x="652" y="141" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-08-26 · 0 public contributions</title></rect>
+    <rect x="652" y="160" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-08-27 · 0 public contributions</title></rect>
+    <rect x="652" y="179" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-08-28 · 0 public contributions</title></rect>
+    <rect x="652" y="198" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-08-29 · 0 public contributions</title></rect>
+    <rect x="671" y="84" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-08-30 · 0 public contributions</title></rect>
+    <rect x="671" y="103" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-08-31 · 0 public contributions</title></rect>
+    <rect x="671" y="122" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-09-01 · 0 public contributions</title></rect>
+    <rect x="671" y="141" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-09-02 · 0 public contributions</title></rect>
+    <rect x="671" y="160" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-09-03 · 0 public contributions</title></rect>
+    <rect x="671" y="179" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-09-04 · 0 public contributions</title></rect>
+    <rect x="671" y="198" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-09-05 · 0 public contributions</title></rect>
+    <rect x="690" y="84" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-09-06 · 0 public contributions</title></rect>
+    <rect x="690" y="103" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-09-07 · 0 public contributions</title></rect>
+    <rect x="690" y="122" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-09-08 · 0 public contributions</title></rect>
+    <rect x="690" y="141" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-09-09 · 0 public contributions</title></rect>
+    <rect x="690" y="160" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-09-10 · 0 public contributions</title></rect>
+    <rect x="690" y="179" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-09-11 · 0 public contributions</title></rect>
+    <rect x="690" y="198" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-09-12 · 0 public contributions</title></rect>
+    <rect x="709" y="84" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-09-13 · 0 public contributions</title></rect>
+    <rect x="709" y="103" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-09-14 · 0 public contributions</title></rect>
+    <rect x="709" y="122" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-09-15 · 0 public contributions</title></rect>
+    <rect x="709" y="141" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-09-16 · 0 public contributions</title></rect>
+    <rect x="709" y="160" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-09-17 · 0 public contributions</title></rect>
+    <rect x="709" y="179" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-09-18 · 0 public contributions</title></rect>
+    <rect x="709" y="198" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-09-19 · 0 public contributions</title></rect>
+    <rect x="728" y="84" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-09-20 · 0 public contributions</title></rect>
+    <rect x="728" y="103" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-09-21 · 0 public contributions</title></rect>
+    <rect x="728" y="122" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-09-22 · 0 public contributions</title></rect>
+    <rect x="728" y="141" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-09-23 · 0 public contributions</title></rect>
+    <rect x="728" y="160" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-09-24 · 0 public contributions</title></rect>
+    <rect x="728" y="179" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-09-25 · 0 public contributions</title></rect>
+    <rect x="728" y="198" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-09-26 · 0 public contributions</title></rect>
+    <rect x="747" y="84" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-09-27 · 0 public contributions</title></rect>
+    <rect x="747" y="103" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-09-28 · 0 public contributions</title></rect>
+    <rect x="747" y="122" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-09-29 · 0 public contributions</title></rect>
+    <rect x="747" y="141" width="15" height="15" rx="2.5" fill="#214547"><title>2026-09-30 · 1 public contribution</title></rect>
+    <rect x="747" y="160" width="15" height="15" rx="2.5" fill="#CBA35F"><title>2026-10-01 · 27 public contributions</title></rect>
+    <rect x="747" y="179" width="15" height="15" rx="2.5" fill="#CBA35F"><title>2026-10-02 · 26 public contributions</title></rect>
+    <rect x="747" y="198" width="15" height="15" rx="2.5" fill="#CBA35F"><title>2026-10-03 · 8 public contributions</title></rect>
+    <rect x="766" y="84" width="15" height="15" rx="2.5" fill="#CBA35F"><title>2026-10-04 · 14 public contributions</title></rect>
+    <rect x="766" y="103" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-10-05 · 0 public contributions</title></rect>
+    <rect x="766" y="122" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-10-06 · 0 public contributions</title></rect>
+    <rect x="766" y="141" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-10-07 · 0 public contributions</title></rect>
+    <rect x="766" y="160" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-10-08 · 0 public contributions</title></rect>
+    <rect x="766" y="179" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-10-09 · 0 public contributions</title></rect>
+    <rect x="766" y="198" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-10-10 · 0 public contributions</title></rect>
+    <rect x="785" y="84" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-10-11 · 0 public contributions</title></rect>
+    <rect x="785" y="103" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-10-12 · 0 public contributions</title></rect>
+    <rect x="785" y="122" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-10-13 · 0 public contributions</title></rect>
+    <rect x="785" y="141" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-10-14 · 0 public contributions</title></rect>
+    <rect x="785" y="160" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-10-15 · 0 public contributions</title></rect>
+    <rect x="785" y="179" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-10-16 · 0 public contributions</title></rect>
+    <rect x="785" y="198" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-10-17 · 0 public contributions</title></rect>
+    <rect x="804" y="84" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-10-18 · 0 public contributions</title></rect>
+    <rect x="804" y="103" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-10-19 · 0 public contributions</title></rect>
+    <rect x="804" y="122" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-10-20 · 0 public contributions</title></rect>
+    <rect x="804" y="141" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-10-21 · 0 public contributions</title></rect>
+    <rect x="804" y="160" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-10-22 · 0 public contributions</title></rect>
+    <rect x="804" y="179" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-10-23 · 0 public contributions</title></rect>
+    <rect x="804" y="198" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-10-24 · 0 public contributions</title></rect>
+    <rect x="823" y="84" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-10-25 · 0 public contributions</title></rect>
+    <rect x="823" y="103" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-10-26 · 0 public contributions</title></rect>
+    <rect x="823" y="122" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-10-27 · 0 public contributions</title></rect>
+    <rect x="823" y="141" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-10-28 · 0 public contributions</title></rect>
+    <rect x="823" y="160" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-10-29 · 0 public contributions</title></rect>
+    <rect x="823" y="179" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-10-30 · 0 public contributions</title></rect>
+    <rect x="823" y="198" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-10-31 · 0 public contributions</title></rect>
+    <rect x="842" y="84" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-11-01 · 0 public contributions</title></rect>
+    <rect x="842" y="103" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-11-02 · 0 public contributions</title></rect>
+    <rect x="842" y="122" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-11-03 · 0 public contributions</title></rect>
+    <rect x="842" y="141" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-11-04 · 0 public contributions</title></rect>
+    <rect x="842" y="160" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-11-05 · 0 public contributions</title></rect>
+    <rect x="842" y="179" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-11-06 · 0 public contributions</title></rect>
+    <rect x="842" y="198" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-11-07 · 0 public contributions</title></rect>
+    <rect x="861" y="84" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-11-08 · 0 public contributions</title></rect>
+    <rect x="861" y="103" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-11-09 · 0 public contributions</title></rect>
+    <rect x="861" y="122" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-11-10 · 0 public contributions</title></rect>
+    <rect x="861" y="141" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-11-11 · 0 public contributions</title></rect>
+    <rect x="861" y="160" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-11-12 · 0 public contributions</title></rect>
+    <rect x="861" y="179" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-11-13 · 0 public contributions</title></rect>
+    <rect x="861" y="198" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-11-14 · 0 public contributions</title></rect>
+    <rect x="880" y="84" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-11-15 · 0 public contributions</title></rect>
+    <rect x="880" y="103" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-11-16 · 0 public contributions</title></rect>
+    <rect x="880" y="122" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-11-17 · 0 public contributions</title></rect>
+    <rect x="880" y="141" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-11-18 · 0 public contributions</title></rect>
+    <rect x="880" y="160" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-11-19 · 0 public contributions</title></rect>
+    <rect x="880" y="179" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-11-20 · 0 public contributions</title></rect>
+    <rect x="880" y="198" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-11-21 · 0 public contributions</title></rect>
+    <rect x="899" y="84" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-11-22 · 0 public contributions</title></rect>
+    <rect x="899" y="103" width="15" height="15" rx="2.5" fill="#214547"><title>2026-11-23 · 2 public contributions</title></rect>
+    <rect x="899" y="122" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-11-24 · 0 public contributions</title></rect>
+    <rect x="899" y="141" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-11-25 · 0 public contributions</title></rect>
+    <rect x="899" y="160" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-11-26 · 0 public contributions</title></rect>
+    <rect x="899" y="179" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-11-27 · 0 public contributions</title></rect>
+    <rect x="899" y="198" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-11-28 · 0 public contributions</title></rect>
+    <rect x="918" y="84" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-11-29 · 0 public contributions</title></rect>
+    <rect x="918" y="103" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-11-30 · 0 public contributions</title></rect>
+    <rect x="918" y="122" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-12-01 · 0 public contributions</title></rect>
+    <rect x="918" y="141" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-12-02 · 0 public contributions</title></rect>
+    <rect x="918" y="160" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-12-03 · 0 public contributions</title></rect>
+    <rect x="918" y="179" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-12-04 · 0 public contributions</title></rect>
+    <rect x="918" y="198" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-12-05 · 0 public contributions</title></rect>
+    <rect x="937" y="84" width="15" height="15" rx="2.5" fill="#142C2E"><title>2026-12-06 · 0 public contributions</title></rect>
+    <rect x="937" y="103" width="15" height="15" rx="2.5" fill="#CBA35F"><title>2026-12-07 · 10 public contributions</title></rect>
+    <rect x="937" y="122" width="15" height="15" rx="2.5" fill="#214547"><title>2026-12-08 · 2 public contributions</title></rect>
+    <rect x="937" y="141" width="15" height="15" rx="2.5" fill="#214547"><title>2026-12-09 · 2 public contributions</title></rect>
+    <rect x="937" y="160" width="15" height="15" rx="2.5" fill="#214547"><title>2026-12-10 · 2 public contributions</title></rect>
+    <rect x="937" y="179" width="15" height="15" rx="2.5" fill="#214547"><title>2026-12-11 · 1 public contribution</title></rect>
+    <rect x="937" y="198" width="15" height="15" rx="2.5" fill="#214547"><title>2026-12-12 · 2 public contributions</title></rect>
+    <rect x="956" y="84" width="15" height="15" rx="2.5" fill="#214547"><title>2026-12-13 · 1 public contribution</title></rect>
+    <rect x="956" y="103" width="15" height="15" rx="2.5" fill="#214547"><title>2026-12-14 · 2 public contributions</title></rect>
+    <rect x="956" y="122" width="15" height="15" rx="2.5" fill="#214547"><title>2026-12-15 · 1 public contribution</title></rect>
+    <rect x="956" y="141" width="15" height="15" rx="2.5" fill="#6DB8AA"><title>2026-12-16 · 5 public contributions</title></rect>
+    <rect x="956" y="160" width="15" height="15" rx="2.5" fill="#CBA35F"><title>2026-12-17 · 20 public contributions</title></rect>
+    <rect x="956" y="179" width="15" height="15" rx="2.5" fill="#CBA35F"><title>2026-12-18 · 14 public contributions</title></rect>
+    <rect x="956" y="198" width="15" height="15" rx="2.5" fill="#CBA35F"><title>2026-12-19 · 12 public contributions</title></rect>
+    <rect x="975" y="84" width="15" height="15" rx="2.5" fill="#CBA35F"><title>2026-12-20 · 20 public contributions</title></rect>
+    <rect x="975" y="103" width="15" height="15" rx="2.5" fill="#6DB8AA"><title>2026-12-21 · 7 public contributions</title></rect>
+    <rect x="975" y="122" width="15" height="15" rx="2.5" fill="#6DB8AA"><title>2026-12-22 · 7 public contributions</title></rect>
+    <rect x="975" y="141" width="15" height="15" rx="2.5" fill="#CBA35F"><title>2026-12-23 · 8 public contributions</title></rect>
+    <rect x="975" y="160" width="15" height="15" rx="2.5" fill="#6DB8AA"><title>2026-12-24 · 7 public contributions</title></rect>
+    <rect x="975" y="179" width="15" height="15" rx="2.5" fill="#35696A"><title>2026-12-25 · 4 public contributions</title></rect>
+    <rect x="975" y="198" width="15" height="15" rx="2.5" fill="#35696A"><title>2026-12-26 · 3 public contributions</title></rect>
+    <rect x="973" y="196" width="19" height="19" rx="4" fill="none" stroke="#CBA35F" stroke-width="1.5"/>
+    <text x="500" y="225" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" letter-spacing="0.8" fill="#CBA35F" text-anchor="start">PEAK WEEK 62</text>
+    <text x="981" y="225" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#7F9F97" text-anchor="end">LESS</text>
+    <rect x="989" y="216" width="8" height="8" rx="1.5" fill="#142C2E"/><rect x="999" y="216" width="8" height="8" rx="1.5" fill="#214547"/><rect x="1009" y="216" width="8" height="8" rx="1.5" fill="#35696A"/><rect x="1019" y="216" width="8" height="8" rx="1.5" fill="#6DB8AA"/><rect x="1029" y="216" width="8" height="8" rx="1.5" fill="#CBA35F"/>
+    <text x="1070" y="225" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#7F9F97" text-anchor="end">MORE</text>
+    <path d="M 500 238 H 1070" fill="none" stroke="#315455" stroke-width="1"/>
+
+    <!-- latest public events (or recently pushed repos if the events API is unavailable) -->
+    <text x="500" y="256" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#6DB8AA" text-anchor="start">LATEST PUBLIC ACTIVITY</text>
+    <text x="1070" y="256" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" letter-spacing="1" fill="#7F9F97" text-anchor="end">NEWEST FIRST</text>
+    <circle cx="503" cy="270" r="2.2" fill="#CBA35F"/>
+    <text x="514" y="274" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" letter-spacing="0.1" fill="#EEE7D5" text-anchor="start">Wat-sons.github.io</text>
+    <text x="666" y="274" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" letter-spacing="0" fill="#C6D7CF" text-anchor="start">pushed to main</text>
+    <text x="1070" y="274" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="500" letter-spacing="0.6" fill="#7F9F97" text-anchor="end">2026-12-24</text>
+    <circle cx="503" cy="291" r="2.2" fill="#6DB8AA"/>
+    <text x="514" y="295" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" letter-spacing="0.1" fill="#EEE7D5" text-anchor="start">flightly</text>
+    <text x="666" y="295" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" letter-spacing="0" fill="#C6D7CF" text-anchor="start">pushed to main</text>
+    <text x="1070" y="295" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="500" letter-spacing="0.6" fill="#7F9F97" text-anchor="end">2026-12-22</text>
+    <circle cx="503" cy="312" r="2.2" fill="#6DB8AA"/>
+    <text x="514" y="316" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" letter-spacing="0.1" fill="#EEE7D5" text-anchor="start">wat-sons-lab</text>
+    <text x="666" y="316" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" letter-spacing="0" fill="#C6D7CF" text-anchor="start">pushed to main</text>
+    <text x="1070" y="316" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="500" letter-spacing="0.6" fill="#7F9F97" text-anchor="end">2026-12-22</text>
+    <circle cx="503" cy="333" r="2.2" fill="#6DB8AA"/>
+    <text x="514" y="337" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" letter-spacing="0.1" fill="#EEE7D5" text-anchor="start">Wat-sons</text>
+    <text x="666" y="337" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" letter-spacing="0" fill="#C6D7CF" text-anchor="start">starred</text>
+    <text x="1070" y="337" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="500" letter-spacing="0.6" fill="#7F9F97" text-anchor="end">2026-12-21</text>
   </g>
-  <path d="M 18.75 0.75 H 1119.25 V 191.25 L 1101.25 209.25 H 0.75 V 18.75 Z" fill="none" stroke="#315455" stroke-width="1.5"/>
+  <path d="M 18.75 0.75 H 1119.25 V 341.25 L 1101.25 359.25 H 0.75 V 18.75 Z" fill="none" stroke="#315455" stroke-width="1.5"/>
 </svg>

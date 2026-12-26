@@ -82,6 +82,15 @@ The rendered README's images are rewritten by GitHub to repository-relative serv
 
 One delivery-time CDN observation: immediately after the bot commit, `/raw/main/assets/activity.svg` and `raw.githubusercontent.com/.../main/...` briefly continued to serve the previous 316-contribution bytes, while `/raw/refs/heads/main/assets/activity.svg` and the Git object at `f54c1a9` already contained 318. A later recheck returned 318 from `/raw/main` too. This was normal edge-cache lag on the same stable relative URL, not a missing asset or a layout failure.
 
+### 2026-12-26 — activity board 2.0 (live, not weekly)
+
+The weekly 365-day plate was replaced by a live board and a generated README feed:
+
+- Schedule changed from Monday-only to **every 3 hours at :17 UTC**; pushes to `main` also trigger a refresh (the bot's own commit is skipped via `paths-ignore` to avoid a loop); manual dispatch remains.
+- `tools/build-activity.mjs` now queries the public contribution calendar plus recently pushed repos (GraphQL) and public events (REST `/users/Wat-sons/events/public`). It renders a 26-week daily heatmap, today / last-7-days / current-streak counters, the yearly totals and the latest public activity; the README block between `ACTIVITY:START/END` is regenerated from the same run.
+- Events are deduplicated per repository (newest event per repo) and the events list falls back to recently pushed repositories if the REST call fails — never invented activity.
+- Commits happen only when `assets/activity.svg` or the README block changes. Details and local commands: [`ACTIVITY-BOARD.md`](ACTIVITY-BOARD.md).
+
 ## Requirements trace
 
 | Brief requirement | Where it landed |
@@ -136,7 +145,7 @@ One delivery-time CDN observation: immediately after the bot commit, `/raw/main/
 ## Known limits / sensible next steps
 
 1. Codeforces blocks simple automated GETs from this network with 403; keep the link, and use its official API (or a browser) for verification. I did not replace the canonical profile link.
-2. The activity plate is a public-contribution snapshot updated weekly. It is intentionally not a real-time dashboard and does not include private contributions. If cadence matters, change the cron in the workflow.
+2. The activity board is a public-contribution snapshot refreshed every 3 hours (GitHub may delay scheduled runs). It is not a real-time dashboard and does not include private contributions. If cadence matters, change the cron in the workflow.
 3. GitHub's edge cache can lag a few moments behind an automated commit. A reload after cache expiry shows the new plate at the same path; no action is normally needed.
 4. The Q is drawn for 640 px and above all the way down to a 40 px footer mark. If a 16 px favicon is later needed, draw a simplified ring/tail variant rather than downscaling the full dial.
 5. Any future project addition should keep the same rule: real repository + real demo + a cover that expresses that project rather than repeating the archive frame with another title.

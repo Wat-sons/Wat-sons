@@ -136,9 +136,31 @@ assert(alts.every((alt) => alt.trim().length >= 18), "every README image has mea
 
 assert(exists(".github/workflows/activity.yml"), "activity workflow exists");
 const workflow = read(".github/workflows/activity.yml");
-for (const needle of ["tools/build-activity.mjs", "GITHUB_TOKEN", "contents: write", "workflow_dispatch:", "schedule:"]) {
+for (const needle of [
+  "tools/build-activity.mjs",
+  "GITHUB_TOKEN",
+  "contents: write",
+  "workflow_dispatch:",
+  "schedule:",
+  'cron: "17 */3 * * *"',
+  "assets/activity.svg README.md",
+]) {
   assert(workflow.includes(needle), `activity workflow includes: ${needle}`);
 }
+const activityBuilder = read("tools/build-activity.mjs");
+for (const needle of ["events/public", "recentRepos", "ACTIVITY_START", "ACTIVITY_END"]) {
+  assert(activityBuilder.includes(needle), `activity builder includes: ${needle}`);
+}
+const feedStart = readme.indexOf("<!-- ACTIVITY:START -->");
+const feedEnd = readme.indexOf("<!-- ACTIVITY:END -->", feedStart);
+assert(feedStart >= 0 && feedEnd > feedStart, "README has a generated activity block between START/END markers");
+if (feedStart >= 0 && feedEnd > feedStart) {
+  const feed = readme.slice(feedStart, feedEnd);
+  assert(feed.includes("**Latest public activity**") && /https:\/\/github\.com\/Wat-sons\//.test(feed),
+    "generated activity feed names public activity and links to repositories");
+}
+assert(/every 3 hours/i.test(readme) && readme.includes("docs/ACTIVITY-BOARD.md"),
+  "README explains the 3-hour live cadence and links the board documentation");
 
 pass("README uses only local relative paths for images");
 notes.push(`${relativeRefs.size} distinct relative references checked`);

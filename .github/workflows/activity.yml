@@ -2,8 +2,17 @@ name: Refresh public activity
 
 on:
   schedule:
-    # Monday 03:23 UTC = 11:23 Asia/Shanghai
-    - cron: "23 3 * * 1"
+    # Every 3 hours at :17 UTC. GitHub can delay scheduled jobs; this is the
+    # refresh target, not a real-time SLA.
+    - cron: "17 */3 * * *"
+  push:
+    branches:
+      - main
+    paths-ignore:
+      # The bot's own refresh commit touches only these; skipping it avoids a
+      # refresh → commit → refresh loop.
+      - assets/activity.svg
+      - README.md
   workflow_dispatch:
 
 permissions:
@@ -28,19 +37,19 @@ jobs:
         with:
           node-version: 22
 
-      - name: Build ORBITAL Q activity plate
+      - name: Build live ORBITAL Q activity board
         run: node tools/build-activity.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Commit refreshed asset when it changed
+      - name: Commit refreshed board and activity feed when they changed
         run: |
-          if git diff --quiet -- assets/activity.svg; then
-            echo "Activity plate is unchanged."
+          if git diff --quiet -- assets/activity.svg README.md; then
+            echo "Activity board and feed are unchanged."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/activity.svg
-          git commit -m "chore(activity): refresh ORBITAL Q signal"
+          git add assets/activity.svg README.md
+          git commit -m "chore(activity): refresh live activity board"
           git push origin HEAD:main
