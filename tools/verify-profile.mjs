@@ -25,7 +25,7 @@ const expectedAssets = [
   "assets/activity.svg",
   "assets/end-of-transmission.svg",
   "assets/projects/xcpc-vp-tracker.svg",
-  "assets/projects/flightly.svg",
+  "assets/projects/flighty.webp",
   "assets/projects/deal-radar.svg",
   "assets/projects/quchen-lab.svg",
 ];
@@ -36,7 +36,9 @@ for (const asset of expectedAssets) {
     continue;
   }
   const bytes = statSync(join(ROOT, asset)).size;
-  assert(bytes > 2000 && bytes < 60000, `${asset} exists and is a lean SVG (${bytes} bytes)`);
+  const raster = asset.endsWith(".webp");
+  assert(bytes > 2000 && bytes < (raster ? 250000 : 60000),
+    `${asset} exists and is a lean ${raster ? "WebP" : "SVG"} (${bytes} bytes)`);
 }
 
 const allSvg = [];
@@ -176,11 +178,6 @@ const contrastPairs = [
   ["#7C9B93", "#071A1C", "XCPC muted on ink"],
   ["#6DB8AA", "#071A1C", "XCPC accent on ink"],
   ["#D3AE68", "#071A1C", "XCPC gold on ink"],
-  ["#142F38", "#E9F1ED", "Flightly title on mist"],
-  ["#38535B", "#E9F1ED", "Flightly body on mist"],
-  ["#4D6669", "#E9F1ED", "Flightly muted on mist"],
-  ["#A94C3B", "#E9F1ED", "Flightly accent on mist"],
-  ["#286F6A", "#E9F1ED", "Flightly teal on mist"],
   ["#F0E6D0", "#0C1815", "Deal Radar title on ink-olive"],
   ["#C4C3B1", "#0C1815", "Deal Radar body on ink-olive"],
   ["#8C9B8D", "#0C1815", "Deal Radar muted on ink-olive"],

@@ -72,6 +72,10 @@ Live screenshots:
 
 The rendered README's images are rewritten by GitHub to repository-relative served URLs under `/Wat-sons/Wat-sons/raw/main/assets/...`; the workflow link is rewritten to `/Wat-sons/Wat-sons/blob/main/.github/workflows/activity.yml`. They do not point at camo, a badge service or an unstable third-party host.
 
+### 2026-12-26 — Flightly cover refresh
+
+Flightly's cover was updated with the **AERIAL JOURNAL / AERO Vol. 02.1** redesign. The profile now uses a real `1120 × 350` hero crop from the updated Flightly page (`assets/projects/flighty.webp`) instead of the retired pale route-field `flighty.svg`; the project description, tags (`TypeScript / React / Recharts`) and alt text now say AERIAL JOURNAL / AERO, and `build-orbital-assets.mjs` no longer regenerates the old vector cover. The cover set is therefore **7 SVG assets + 1 WebP project cover**; `verify-profile.mjs` validates the WebP as a lean cover asset and now checks 19 text contrast pairs.
+
 ## Activity automation
 
 - Workflow: [`Refresh public activity`](../.github/workflows/activity.yml)

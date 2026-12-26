@@ -615,22 +615,10 @@ function buildCovers() {
     }),
   );
 
-  write(
-    "assets/projects/flightly.svg",
-    coverShell({
-      palette: FLIGHTLY_PALETTE,
-      index: "PRJ—02",
-      kicker: "PERSONAL FARE ATLAS",
-      title: ["FLIGHTLY", "AERIAL"],
-      summary: [
-        "A personal flight-fare atlas: tracked routes, price history",
-        "and a quiet interface that speaks only from real data.",
-      ],
-      tags: "TYPESCRIPT / REACT / D3-GEO",
-      art: flightlyArt,
-      ariaId: "flightly",
-    }),
-  );
+  // Flightly's cover is now the real AERO Vol. 02.1 hero crop
+  // (assets/projects/flighty.webp), captured from the live AERIAL JOURNAL
+  // page — it is intentionally not redrawn as a vector field here. Refresh
+  // that WebP from a new hero capture when Flightly's cover changes again.
 
   write(
     "assets/projects/deal-radar.svg",

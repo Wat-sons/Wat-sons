@@ -44,10 +44,10 @@ A local-first practice board that turns scattered XCPC solutions and Codeforces 
 
 ### 02 · Flightly
 
-[![Flightly cover — a pale aerial route field linking monitored airports](assets/projects/flightly.svg)](https://wat-sons.github.io/flightly/)
+<a href="https://wat-sons.github.io/flightly/"><img src="assets/projects/flighty.webp" alt="Flightly AERIAL JOURNAL cover — young navigator AERO by the airport window with the FLIGHTLY wordmark and real route strip." width="100%"></a>
 
-A personal flight-fare atlas: tracked routes, fare history and a quiet interface that speaks only from stored observations.<br>
-`TypeScript / React / D3-geo` &nbsp;·&nbsp; **[Live atlas ↗](https://wat-sons.github.io/flightly/)** &nbsp;·&nbsp; **[Repository ↗](https://github.com/Wat-sons/flightly)**
+AERIAL JOURNAL — a personal flight-fare notebook with young navigator AERO, tracked routes and stored fare history that never invents a price.<br>
+`TypeScript / React / Recharts` &nbsp;·&nbsp; **[Live journal ↗](https://wat-sons.github.io/flightly/)** &nbsp;·&nbsp; **[Repository ↗](https://github.com/Wat-sons/flightly)**
 
 ### 03 · Deal Radar
 
