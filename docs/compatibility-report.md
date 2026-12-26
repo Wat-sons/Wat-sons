@@ -90,6 +90,7 @@ The weekly 365-day plate was replaced by a live board and a generated README fee
 - `tools/build-activity.mjs` now queries the public contribution calendar plus recently pushed repos (GraphQL) and public events (REST `/users/Wat-sons/events/public`). It renders a 26-week daily heatmap, today / last-7-days / current-streak counters, the yearly totals and the latest public activity; the README block between `ACTIVITY:START/END` is regenerated from the same run.
 - Events are deduplicated per repository (newest event per repo) and the events list falls back to recently pushed repositories if the REST call fails — never invented activity.
 - Commits happen only when `assets/activity.svg` or the README block changes. Details and local commands: [`ACTIVITY-BOARD.md`](ACTIVITY-BOARD.md).
+- Proof on the same day: workflow run [`51898510121`](https://github.com/Wat-sons/Wat-sons/actions/runs/51898510121) completed success from the push; its bot commit [`20776c0`](https://github.com/Wat-sons/Wat-sons/commit/20776c0) refreshed `assets/activity.svg` (356 public contributions / 4 today / 57 last 7 days / 20-day streak) and the README **Recently pushed** feed. The bot commit did not trigger another run (paths-ignore).
 
 ## Requirements trace
 

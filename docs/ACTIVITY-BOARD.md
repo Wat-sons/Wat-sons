@@ -51,3 +51,5 @@ node tools/render-check.mjs
 ## 2026-12-26 refresh
 
 The previous plate (weekly, 1120×210, 365-day aggregate + weekly trace) was replaced by this 1120×360 board. The workflow cron changed from Monday-only to every 3 hours, the README block now changes with actual public activity, and `verify-profile.mjs` checks for the markers, the 3-hour cadence and the generated feed.
+
+First live refresh after the change: workflow run [`51898510121`](https://github.com/Wat-sons/Wat-sons/actions/runs/51898510121) (success) committed [`20776c0`](https://github.com/Wat-sons/Wat-sons/commit/20776c0), updating the board to 356 public contributions / 4 today / 57 last 7 days / 20-day streak and refreshing the README **Recently pushed** feed. No refresh loop was triggered by the bot commit.
