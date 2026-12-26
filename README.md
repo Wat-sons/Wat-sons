@@ -122,7 +122,7 @@ The [interactive archive](https://wat-sons.github.io/#competition) on my persona
 **Recently pushed**
 - 2026-12-26 · [flightly](https://github.com/Wat-sons/flightly) — TypeScript
 - 2026-12-26 · [deal-radar](https://github.com/Wat-sons/deal-radar) — Python
-- 2026-12-26 · [Wat-sons.github.io](https://github.com/Wat-sons/Wat-sons.github.io) — JavaScript
+- 2026-12-26 · [Wat-sons](https://github.com/Wat-sons/Wat-sons) — JavaScript
 <!-- ACTIVITY:END -->
 
 The board and the feed above are rebuilt from the GitHub public API **every 3 hours** by [the activity workflow](.github/workflows/activity.yml) — they change as public activity changes; it is not a static badge. Public contributions only; private activity is never included. If the image fails to load, the [live contribution calendar](https://github.com/Wat-sons?tab=overview) is the source of truth. [How the board works →](docs/ACTIVITY-BOARD.md)
