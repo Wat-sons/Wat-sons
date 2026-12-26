@@ -115,14 +115,14 @@ The [interactive archive](https://wat-sons.github.io/#competition) on my persona
 <!-- ACTIVITY:START -->
 **Latest public activity** — public GitHub events, newest first
 
-- 2026-12-24 · [Wat-sons/Wat-sons.github.io](https://github.com/Wat-sons/Wat-sons.github.io) — pushed to main
+- 2026-12-26 · [Wat-sons/Wat-sons](https://github.com/Wat-sons/Wat-sons) — pushed to main
+- 2026-12-26 · [Wat-sons/Wat-sons.github.io](https://github.com/Wat-sons/Wat-sons.github.io) — pushed to main
 - 2026-12-22 · [Wat-sons/flightly](https://github.com/Wat-sons/flightly) — pushed to main
-- 2026-12-22 · [Wat-sons/wat-sons-lab](https://github.com/Wat-sons/wat-sons-lab) — pushed to main
 
 **Recently pushed**
-- 2026-12-26 · [Wat-sons](https://github.com/Wat-sons/Wat-sons) — JavaScript
-- 2026-12-26 · [Wat-sons.github.io](https://github.com/Wat-sons/Wat-sons.github.io) — JavaScript
 - 2026-12-26 · [flightly](https://github.com/Wat-sons/flightly) — TypeScript
+- 2026-12-26 · [deal-radar](https://github.com/Wat-sons/deal-radar) — Python
+- 2026-12-26 · [Wat-sons.github.io](https://github.com/Wat-sons/Wat-sons.github.io) — JavaScript
 <!-- ACTIVITY:END -->
 
 The board and the feed above are rebuilt from the GitHub public API **every 3 hours** by [the activity workflow](.github/workflows/activity.yml) — they change as public activity changes; it is not a static badge. Public contributions only; private activity is never included. If the image fails to load, the [live contribution calendar](https://github.com/Wat-sons?tab=overview) is the source of truth. [How the board works →](docs/ACTIVITY-BOARD.md)
