@@ -115,12 +115,12 @@ The [interactive archive](https://wat-sons.github.io/#competition) on my persona
 <!-- ACTIVITY:START -->
 **Latest public activity** — public GitHub events, newest first
 
-- 2026-12-26 · [Wat-sons/Wat-sons](https://github.com/Wat-sons/Wat-sons) — pushed to main
 - 2026-12-26 · [Wat-sons/Wat-sons.github.io](https://github.com/Wat-sons/Wat-sons.github.io) — pushed to main
+- 2026-12-26 · [Wat-sons/Wat-sons](https://github.com/Wat-sons/Wat-sons) — pushed to main
 - 2026-12-22 · [Wat-sons/flightly](https://github.com/Wat-sons/flightly) — pushed to main
 
 **Recently pushed**
-- 2026-12-26 · [flightly](https://github.com/Wat-sons/flightly) — TypeScript
+- 2026-12-27 · [flightly](https://github.com/Wat-sons/flightly) — TypeScript
 - 2026-12-26 · [deal-radar](https://github.com/Wat-sons/deal-radar) — Python
 - 2026-12-26 · [Wat-sons](https://github.com/Wat-sons/Wat-sons) — JavaScript
 <!-- ACTIVITY:END -->
