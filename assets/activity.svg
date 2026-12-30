@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 360" width="1120" height="360" role="img" aria-labelledby="activity-title activity-desc">
-  <title id="activity-title">QUCHEN — live public GitHub activity board, 2025-12-28 to 2026-12-29</title>
-  <desc id="activity-desc">374 public contributions across 45 active days, a longest streak of 23 days, 23-day current streak, 45 in the last 7 days, 3 today, 8 public non-fork repositories. Board through 2026-12-29; generated from public GitHub data on 2026-12-29. Latest activity: Wat-sons/Wat-sons.github.io pushed to main (2026-12-28); Wat-sons/Wat-sons pushed to main (2026-12-26); Wat-sons/flightly pushed to main (2026-12-22); Wat-sons/wat-sons-lab pushed to main (2026-12-22)</desc>
+  <title id="activity-title">QUCHEN — live public GitHub activity board, 2025-12-28 to 2026-12-30</title>
+  <desc id="activity-desc">376 public contributions across 46 active days, a longest streak of 24 days, 24-day current streak, 39 in the last 7 days, 2 today, 8 public non-fork repositories. Board through 2026-12-30; generated from public GitHub data on 2026-12-30. Latest activity: Wat-sons/Wat-sons.github.io pushed to main (2026-12-28); Wat-sons/Wat-sons pushed to main (2026-12-26); Wat-sons/flightly pushed to main (2026-12-22); Wat-sons/wat-sons-lab pushed to main (2026-12-22)</desc>
   <defs>
     <clipPath id="activityClip"><path d="M 18.75 0.75 H 1119.25 V 341.25 L 1101.25 359.25 H 0.75 V 18.75 Z"/></clipPath>
     <radialGradient id="activityWash" cx="86%" cy="22%" r="76%">
@@ -20,25 +20,25 @@
     <!-- left: current readings -->
     <text x="48" y="44" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="1.45" fill="#6DB8AA" text-anchor="start">PUBLIC ACTIVITY / LIVE SIGNAL</text>
     <text x="432" y="44" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" letter-spacing="1.1" fill="#7F9F97" text-anchor="end">AUTO / 3H</text>
-    <text x="45" y="130" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="82" font-weight="700" letter-spacing="-1.6" fill="#EEE7D5" text-anchor="start">374</text>
+    <text x="45" y="130" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="82" font-weight="700" letter-spacing="-1.6" fill="#EEE7D5" text-anchor="start">376</text>
     <text x="203" y="94" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="700" letter-spacing="1.1" fill="#EEE7D5" text-anchor="start">CONTRIBUTIONS / 365 DAYS</text>
-    <text x="203" y="118" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" letter-spacing="0.85" fill="#C6D7CF" text-anchor="start">45 ACTIVE DAYS</text>
-    <text x="203" y="140" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" letter-spacing="0.85" fill="#C6D7CF" text-anchor="start">23-DAY LONGEST STREAK</text>
+    <text x="203" y="118" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" letter-spacing="0.85" fill="#C6D7CF" text-anchor="start">46 ACTIVE DAYS</text>
+    <text x="203" y="140" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" letter-spacing="0.85" fill="#C6D7CF" text-anchor="start">24-DAY LONGEST STREAK</text>
     <path d="M 48 166 H 432" fill="none" stroke="#315455" stroke-width="1"/>
 
     <!-- three live counters -->
-    <text x="48" y="192" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-0.8" fill="#EEE7D5" text-anchor="start">3</text>
+    <text x="48" y="192" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-0.8" fill="#EEE7D5" text-anchor="start">2</text>
     <text x="48" y="212" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#6DB8AA" text-anchor="start">TODAY</text>
-    <text x="170" y="192" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-0.8" fill="#EEE7D5" text-anchor="start">45</text>
+    <text x="170" y="192" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-0.8" fill="#EEE7D5" text-anchor="start">39</text>
     <text x="170" y="212" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#6DB8AA" text-anchor="start">LAST 7 DAYS</text>
-    <text x="292" y="192" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-0.8" fill="#EEE7D5" text-anchor="start">23</text>
+    <text x="292" y="192" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-0.8" fill="#EEE7D5" text-anchor="start">24</text>
     <text x="292" y="212" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#6DB8AA" text-anchor="start">CURRENT STREAK</text>
 
     <path d="M 48 234 H 432" fill="none" stroke="#315455" stroke-width="1"/>
     <rect x="48" y="253" width="6" height="6" fill="#CBA35F"/>
     <text x="64" y="260" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" letter-spacing="0.9" fill="#C6D7CF" text-anchor="start">8 PUBLIC REPOSITORIES</text>
-    <text x="48" y="287" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="0.9" fill="#7F9F97" text-anchor="start">LAST ACTIVE 2026-12-29</text>
-    <text x="48" y="309" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="0.9" fill="#7F9F97" text-anchor="start">DATA THROUGH 2026-12-29</text>
+    <text x="48" y="287" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="0.9" fill="#7F9F97" text-anchor="start">LAST ACTIVE 2026-12-30</text>
+    <text x="48" y="309" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="0.9" fill="#7F9F97" text-anchor="start">DATA THROUGH 2026-12-30</text>
     <text x="48" y="332" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" letter-spacing="0.9" fill="#7F9F97" text-anchor="start">PUBLIC CONTRIBUTIONS ONLY</text>
 
     <path d="M 462 34 V 326" fill="none" stroke="#315455" stroke-width="1.2"/>
@@ -229,7 +229,8 @@
     <rect x="975" y="84" width="15" height="15" rx="2.5" fill="#6DB8AA"><title>2026-12-27 · 5 public contributions</title></rect>
     <rect x="975" y="103" width="15" height="15" rx="2.5" fill="#6DB8AA"><title>2026-12-28 · 7 public contributions</title></rect>
     <rect x="975" y="122" width="15" height="15" rx="2.5" fill="#35696A"><title>2026-12-29 · 3 public contributions</title></rect>
-    <rect x="973" y="120" width="19" height="19" rx="4" fill="none" stroke="#CBA35F" stroke-width="1.5"/>
+    <rect x="975" y="141" width="15" height="15" rx="2.5" fill="#214547"><title>2026-12-30 · 2 public contributions</title></rect>
+    <rect x="973" y="139" width="19" height="19" rx="4" fill="none" stroke="#CBA35F" stroke-width="1.5"/>
     <text x="500" y="225" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" letter-spacing="0.8" fill="#CBA35F" text-anchor="end">PEAK WEEK 64</text>
     <text x="981" y="225" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#7F9F97" text-anchor="end">LESS</text>
     <rect x="989" y="216" width="8" height="8" rx="1.5" fill="#142C2E"/><rect x="999" y="216" width="8" height="8" rx="1.5" fill="#214547"/><rect x="1009" y="216" width="8" height="8" rx="1.5" fill="#35696A"/><rect x="1019" y="216" width="8" height="8" rx="1.5" fill="#6DB8AA"/><rect x="1029" y="216" width="8" height="8" rx="1.5" fill="#CBA35F"/>
