@@ -120,8 +120,8 @@ The [interactive archive](https://wat-sons.github.io/#competition) on my persona
 - 2026-12-22 · [Wat-sons/flightly](https://github.com/Wat-sons/flightly) — pushed to main
 
 **Recently pushed**
-- 2026-12-31 · [flightly](https://github.com/Wat-sons/flightly) — TypeScript
-- 2026-12-31 · [deal-radar](https://github.com/Wat-sons/deal-radar) — Python
+- 2027-01-01 · [flightly](https://github.com/Wat-sons/flightly) — TypeScript
+- 2027-01-01 · [deal-radar](https://github.com/Wat-sons/deal-radar) — Python
 - 2026-12-31 · [Wat-sons](https://github.com/Wat-sons/Wat-sons) — JavaScript
 <!-- ACTIVITY:END -->
 
